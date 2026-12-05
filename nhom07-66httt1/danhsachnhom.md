@@ -15,7 +15,7 @@
 | :-: | :--- | :-: | :-: | :--- | :--- | :-: | :--- |
 | 1 | Phùng Minh Anh | 2351170574 | 65KTPM | Nhóm trưởng (PM) | Quản lý tiến độ, điều phối nhóm; Task 01: `05_kiem_soat_thay_doi_pham_vi.md` | 100% | pminhanh5002@gmail.com |
 | 2 | Vũ Tuấn Khanh | 2251172386 | 64KTPM4 | Thành viên (BA) | Phân tích yêu cầu, tổng quan; Task 01: `01_tong_quan_va_muc_tieu.md` | 100% | tuankhanh594@gmail.com |
-| 3 | Đặng Xuân Minh | 2251172421 | 64KTPM4 | Thành viên (Tech Lead) | Kiến trúc hệ thống, thiết kế WBS; Task 01: `03_wbs_phan_ra_cong_viec.md` | 100% | [Cập nhật] |
+| 3 | Đặng Xuân Minh | 2251172421 | 64KTPM4 | Thành viên (Tech Lead) | Kiến trúc hệ thống, thiết kế WBS; Task 01: `03_wbs_phan_ra_cong_viec.md` | 100% | minh76720@gmail.com |
 | 4 | Vũ Huy Hoàng | 2451160783 | 66HTTT1 | Thành viên (Dev) | Xây dựng prototype web, tuyên bố phạm vi; Task 01: `02_tuyen_bo_pham_vi.md` | 100% | huyhoang06900@gmail.com |
 | 5 | Trần Thị Anh Thư | 2451160831 | 66HTTT1 | Thành viên (QA) | Kiểm thử, lập ma trận RACI; Task 01: `04_raci_va_kiem_soat_pham_vi.md` | 100% | [Cập nhật] |
 
@@ -54,4 +54,3 @@ nhom07-66httt1/
 1. Bước 1: Thiết lập cấu hình môi trường (sao chép `.env.example` thành `.env` và điền tham số khi triển khai prototype).
 2. Bước 2: Cài đặt các gói phụ thuộc cho backend (`pip install -r requirements.txt`) và frontend (`npm install`).
 3. Bước 3: Khởi chạy backend API và frontend web để kiểm thử luồng gợi ý trang phục.
-
