@@ -16,7 +16,7 @@
 | **Giảng viên hướng dẫn** | ThS. Đỗ Oanh Cường |
 | **Quản lý dự án (PM)** | Phùng Minh Anh |
 | **Thành viên** | Vũ Tuấn Khanh, Đặng Xuân Minh, Vũ Huy Hoàng, Trần Thị Anh Thư |
-| **Thời gian thực hiện** | 12 tuần trong học kỳ **[Giả định]** |
+| **Thời gian thực hiện** | 05 tuần |
 
 ---
 
@@ -51,12 +51,12 @@ Nghiên cứu và xây dựng mẫu thử hệ thống gợi ý trang phục cá
 
 | Mã | Mục tiêu | S – Cụ thể | M – Đo lường | A – Khả thi | R – Liên quan | T – Thời hạn |
 | :-: | :--- | :--- | :--- | :--- | :--- | :-: |
-| MT1 | Số hoá tủ đồ | Người dùng thêm/sửa/xoá món đồ kèm ảnh và thuộc tính (loại, màu, chất liệu, mùa, mức độ trang trọng) | Một người dùng nhập được ≥ 20 món đồ; thao tác thêm 1 món ≤ 1 phút | Dùng form và chụp ảnh, không cần nhận diện tự động | Là dữ liệu đầu vào bắt buộc cho gợi ý | Tuần 8 |
-| MT2 | Gợi ý theo thời tiết và dịp | Đề xuất bộ phối dựa trên nhiệt độ, thời tiết (API miễn phí) và dịp sử dụng | Mỗi yêu cầu trả về ≥ 3 bộ phối trong ≤ 3 giây | Luật phối đồ rule-based, API thời tiết gói free | Giải quyết trực tiếp vấn đề 1 và 2 | Tuần 9 |
-| MT3 | Rút ngắn thời gian lựa chọn | So sánh thời gian chọn đồ trước và sau khi dùng hệ thống | Giảm ≥ 30% thời gian chọn trung bình trên ≥ 10 người dùng thử | Thử nghiệm trong 1 tuần với bạn bè, sinh viên | Là mục tiêu chính của đề tài | Tuần 11 |
-| MT4 | Mức độ phù hợp của gợi ý | Người dùng đánh giá thích/không thích từng gợi ý | ≥ 70% gợi ý được đánh giá "phù hợp" | Có cơ chế phản hồi đơn giản trong ứng dụng | Đo chất lượng hệ thống gợi ý | Tuần 11 |
-| MT5 | Tận dụng tủ đồ | Hệ thống hạn chế gợi ý lặp lại món vừa mặc | ≥ 60% số món trong tủ đồ được gợi ý ít nhất 1 lần trong 2 tuần thử nghiệm | Dùng lịch sử mặc để xoay vòng | Giải quyết vấn đề 3 | Tuần 11 |
-| MT6 | Hoàn thành hồ sơ quản lý dự án | Đủ tài liệu phạm vi, WBS, RACI, kế hoạch, rủi ro, báo cáo | 100% tài liệu nộp đúng hạn, đúng thư mục và nhánh nhóm | Phân công mỗi thành viên phụ trách tệp riêng | Yêu cầu của học phần | Tuần 12 |
+| MT1 | Số hoá tủ đồ | Người dùng thêm/sửa/xoá món đồ kèm ảnh và thuộc tính (loại, màu, chất liệu, mùa, mức độ trang trọng) | Một người dùng nhập được ≥ 20 món đồ; thao tác thêm 1 món ≤ 1 phút | Dùng form và chụp ảnh, không cần nhận diện tự động | Là dữ liệu đầu vào bắt buộc cho gợi ý | Tuần 3 |
+| MT2 | Gợi ý theo thời tiết và dịp | Đề xuất bộ phối dựa trên nhiệt độ, thời tiết (API miễn phí) và dịp sử dụng | Mỗi yêu cầu trả về ≥ 3 bộ phối trong ≤ 3 giây | Luật phối đồ rule-based, API thời tiết gói free | Giải quyết trực tiếp vấn đề 1 và 2 | Tuần 4 |
+| MT3 | Rút ngắn thời gian lựa chọn | So sánh thời gian chọn đồ trước và sau khi dùng hệ thống | Giảm ≥ 30% thời gian chọn trung bình trên ≥ 10 người dùng thử | Thử nghiệm trong 1 tuần với bạn bè, sinh viên | Là mục tiêu chính của đề tài | Tuần 5 |
+| MT4 | Mức độ phù hợp của gợi ý | Người dùng đánh giá thích/không thích từng gợi ý | ≥ 70% gợi ý được đánh giá "phù hợp" | Có cơ chế phản hồi đơn giản trong ứng dụng | Đo chất lượng hệ thống gợi ý | Tuần 5 |
+| MT5 | Tận dụng tủ đồ | Hệ thống hạn chế gợi ý lặp lại món vừa mặc | ≥ 60% số món trong tủ đồ được gợi ý ít nhất 1 lần trong tuần thử nghiệm | Dùng lịch sử mặc để xoay vòng | Giải quyết vấn đề 3 | Tuần 5 |
+| MT6 | Hoàn thành hồ sơ quản lý dự án | Đủ tài liệu phạm vi, WBS, RACI, kế hoạch, rủi ro, báo cáo | 100% tài liệu nộp đúng hạn, đúng thư mục và nhánh nhóm | Phân công mỗi thành viên phụ trách tệp riêng | Yêu cầu của học phần | Tuần 5 |
 
 ---
 
@@ -64,7 +64,7 @@ Nghiên cứu và xây dựng mẫu thử hệ thống gợi ý trang phục cá
 
 | Mã | Sản phẩm | Mô tả ngắn |
 | :-: | :--- | :--- |
-| SP1 | **Mẫu thử ứng dụng gợi ý trang phục** | Ứng dụng (web hoặc mobile) gồm: tài khoản và hồ sơ sở thích, quản lý tủ đồ số, gợi ý bộ phối theo thời tiết và dịp, phản hồi thích/không thích, lịch sử trang phục **[Giả định: nền tảng cụ thể do nhóm chọn]** |
+| SP1 | **Mẫu thử ứng dụng gợi ý trang phục** | Prototype Web (Frontend: React/Next.js + Tailwind CSS; Backend: Python FastAPI; CSDL: SQLite/PostgreSQL) gồm: tài khoản và hồ sơ sở thích, quản lý tủ đồ số, gợi ý bộ phối theo thời tiết và dịp, phản hồi thích/không thích, lịch sử trang phục |
 | SP2 | **Bộ luật và mô hình gợi ý** | Tập luật phối đồ (màu sắc, loại đồ, mức độ trang trọng, nhiệt độ) và cơ chế cá nhân hoá từ phản hồi |
 | SP3 | **Cơ sở dữ liệu tủ đồ mẫu** | Dữ liệu món đồ và bộ phối dùng để demo và thử nghiệm |
 | SP4 | **Báo cáo thử nghiệm người dùng** | Số liệu đo MT3, MT4, MT5 trên nhóm người dùng thử |
