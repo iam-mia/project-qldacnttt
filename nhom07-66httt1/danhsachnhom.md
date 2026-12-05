@@ -5,7 +5,7 @@
 - **Tên nhóm:** `nhom07-66httt1`
 - **Tên lớp học phần:** 66HTTT1 - Quản Lý Dự Án Công Nghệ Thông Tin
 - **Tên đề tài / dự án:** Nghiên cứu hệ thống gợi ý trang phục cá nhân nhằm tối ưu hoá thời gian lựa chọn của người dùng
-- **Giảng viên hướng dẫn:** [Điền tên giảng viên]
+- **Giảng viên hướng dẫn:** ThS. Đỗ Oanh Cường
 
 ---
 
@@ -54,3 +54,4 @@ nhom07-66httt1/
 1. Bước 1: Thiết lập cấu hình môi trường (sao chép tệp cấu hình mẫu và điền tham số).
 2. Bước 2: Cài đặt các gói phụ thuộc.
 3. Bước 3: Khởi chạy ứng dụng hoặc mở tệp kế hoạch dự án tương ứng.
+
