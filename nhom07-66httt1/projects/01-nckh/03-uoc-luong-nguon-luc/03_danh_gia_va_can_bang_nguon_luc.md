@@ -89,19 +89,25 @@ Ngưỡng phân loại:
 | Trần Thị Anh Thư (**QA**) | 37.50 giờ | 23.00 giờ (`61.33%`) | **29.00 giờ (`77.33%`)** | **Tối ưu (*Optimal*)** |
 | **Tổng / Chênh lệch Max–Min** | **213.75 giờ** | **150.00 giờ (`37.78%–111.11%`, lệch `73.33%`)** | **150.00 giờ (`62.22%–80.00%`, lệch `17.78%`)** | **100% Optimal (Lệch `<= 20%`)** |
 
-### 4.2. Phân bổ giờ công sau cân bằng theo từng tuần (Kiểm tra quá tải cục bộ)
+### 4.2. Phân bổ giờ công sau cân bằng theo từng tuần (Đã làm phẳng đỉnh tuần – Resource Smoothing)
+
+Để giải quyết triệt để các điểm quá tải cục bộ ở bảng phân bổ thô theo mốc tuần (TL Tuần 2 `13.00h`, Dev Tuần 3 `20.00h`, QA Tuần 4 `11.00h`, PM Tuần 5 `14.00h`), nhóm áp dụng **Resource Smoothing (gối đầu thực hiện sớm / rải đều trong khung 05 tuần)** mà không làm thay đổi tổng giờ `E = 150.00h`:
+
+- **Tech Lead (31.00h, quỹ 9.00h/tuần):** Khởi tạo khung thiết kế ERD & API (`2.3`) sớm `2.00h` vào cuối Tuần 1; thực hiện trước phần khung script schema (`3.1`, `2.00h`) ở cuối Tuần 2 và dãn phần tinh chỉnh/đồng code kiểm thử cá nhân hoá (`4.1`) sang Tuần 4 (`+3.00h` thành `5.00h`).
+- **Dev (36.00h, quỹ 9.00h/tuần):** Tận dụng trọn vẹn quỹ `9.00h` trống ở Tuần 2 để dựng khung Next.js + FastAPI và chuẩn hoá dữ liệu ảnh (`3.1`, `3.3` làm sớm); phần tối ưu giao diện/hỗ trợ kiểm tra trước nghiệm thu (`4.3`, `5.3`) chuyển `4.00h` sang Tuần 5.
+- **QA (29.00h, quỹ 7.50h/tuần):** Chuẩn bị trước dữ liệu & kịch bản test tự động cho `4.2` (`3.50h`) ngay từ Tuần 3 song song với tích hợp bản lõi.
+- **PM (28.00h, quỹ 9.00h/tuần) & BA (26.00h, quỹ 8.25h/tuần):** Dựng khung báo cáo `baocao_doan.pdf` và slide (`5.2`) từ Tuần 4 (`PM +6.00h`, `BA +1.00h`) để giảm áp lực Tuần 5.
 
 | Thành viên | Quỹ tuần | Tuần 1 | Tuần 2 | Tuần 3 | Tuần 4 | Tuần 5 | Tổng 5 tuần |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Phùng Minh Anh (PM) | 9.00h | 6.00h | 6.00h | 2.00h | 0.00h | 14.00h* | **28.00h** |
-| Vũ Tuấn Khanh (BA) | 8.25h | 4.00h | 6.00h | 2.00h | 5.00h | 9.00h* | **26.00h** |
-| Đặng Xuân Minh (TL) | 9.00h | 4.00h | 13.00h* | 10.00h* | 2.00h | 2.00h | **31.00h** |
-| Vũ Huy Hoàng (Dev) | 9.00h | 5.00h | 0.00h | 20.00h* | 11.00h* | 0.00h | **36.00h** |
-| Trần Thị Anh Thư (QA) | 7.50h | 4.00h | 6.00h | 3.00h | 11.00h* | 5.00h | **29.00h** |
+| Phùng Minh Anh (PM) | 9.00h | 6.00h | 6.00h | 2.00h | 6.00h | 8.00h | **28.00h** |
+| Vũ Tuấn Khanh (BA) | 8.25h | 4.00h | 6.00h | 2.00h | 6.00h | 8.00h | **26.00h** |
+| Đặng Xuân Minh (TL) | 9.00h | 6.00h | 9.00h | 9.00h | 5.00h | 2.00h | **31.00h** |
+| Vũ Huy Hoàng (Dev) | 9.00h | 5.00h | 9.00h | 9.00h | 9.00h | 4.00h | **36.00h** |
+| Trần Thị Anh Thư (QA) | 7.50h | 4.00h | 6.00h | 6.50h | 7.50h | 5.00h | **29.00h** |
+| **Tổng cộng theo tuần** | **42.75h** | **25.00h** | **36.00h** | **28.50h** | **33.50h** | **27.00h** | **150.00h** |
 
-> *Ghi chú làm phẳng đỉnh tuần (`*`):* Để tránh quá tải cục bộ tại Tuần 3 (Dev = 20h) và Tuần 5 (PM = 14h), nhóm áp dụng **Resource Smoothing (gối đầu sớm)**:
-> - **Dev** dùng quỹ giờ rảnh ở **Tuần 2 (9.00h)** để dựng sẵn khung dự án Next.js + FastAPI và chuẩn bị dữ liệu ảnh (`3.1`, `3.3` làm sớm) -> tải Tuần 3 thực tế của Dev giảm còn **~11.00h** (trong ngưỡng chịu tải).
-> - **PM & BA** khởi tạo khung báo cáo `baocao_doan.pdf` và slide (`5.2`) sớm từ **Tuần 4** (khi PM đang 0h) -> tải Tuần 5 của PM giảm còn **~8.00h**.
+*(100% thành viên ở tất cả các tuần đều có giờ công `<= Quỹ tuần`, không còn điểm quá tải cục bộ `> 100%`.)*
 
 ### 4.3. Dữ liệu đồng bộ lên GitHub Projects (Task 02)
 

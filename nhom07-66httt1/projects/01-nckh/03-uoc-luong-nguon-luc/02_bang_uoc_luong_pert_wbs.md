@@ -63,6 +63,8 @@
 | | **Tổng nỗ lực dự kiến (gồm dự phòng 15%)** | **22** | — | — | — | **172.50** | — |
 
 > **Nhận xét rủi ro PERT:** Có 02 gói công việc mang độ bất định cao (`\sigma >= 1.00`) tập trung ở Tuần 3 là **`3.2`** (`\sigma = 1.33` giờ) và **`3.3`** (`\sigma = 1.00` giờ), đều thuộc phạm vi lập trình Prototype Web. Quỹ dự phòng **22.50 giờ** (15%) và tổng quỹ giờ khả dụng toàn nhóm **213.75 giờ** (còn dư 41.25 giờ đệm so với 172.50 giờ) đủ sức hấp thụ rủi ro này nếu phân bổ tải hợp lý.
+>
+> **Xác nhận rà soát kỹ thuật (Đặng Xuân Minh – Tech Lead):** Đã kiểm tra và thống nhất định mức PERT cho các gói thiết kế & lập trình lõi (`1.4`, `2.3`, `2.4`, `3.1`, `3.2`, `3.3`, `4.1`). Trong đó, rủi ro phát sinh ở `3.2` (`12.00` giờ) và `4.1` (`8.00` giờ) được giảm thiểu bằng việc tách phần Engine gợi ý & script CSDL sang Tech Lead đồng thực hiện và tái sử dụng bộ luật đã chốt ở `2.4`.
 
 ---
 

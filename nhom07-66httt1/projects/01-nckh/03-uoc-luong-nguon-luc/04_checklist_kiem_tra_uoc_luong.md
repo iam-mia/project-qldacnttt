@@ -49,6 +49,6 @@
 - [ ] **C13.** Trường `Estimate` và `Start Date`/`Target Date` trên **GitHub Projects** (Task 02) đã được cập nhật khớp với kết quả PERT sau cân bằng tải.
   - *Trạng thái & Hành động:* Đã lập bảng giá trị đồng bộ tại Mục 4.3 của `03_danh_gia_va_can_bang_nguon_luc.md`; **cần nhóm trưởng/thành viên cập nhật trực tiếp lên giao diện GitHub Projects** rồi đánh dấu `[x]` hoàn tất.
 - [ ] **C14.** 100% thành viên có tên trong `danhsachnhom.md` tự tham gia ước lượng phần việc của mình và có ít nhất **01 commit** mang mã `[task03]` từ tài khoản GitHub cá nhân.
-  - *Trạng thái & Hành động:* Hiện đã có commit `[task03]` của Phùng Minh Anh (`a65f410`) và Trần Thị Anh Thư; **đang chờ Vũ Tuấn Khanh, Đặng Xuân Minh, Vũ Huy Hoàng rà soát/bổ sung commit `[task03]`** từ tài khoản cá nhân.
+  - *Trạng thái & Hành động:* Đã có commit `[task03]` của Phùng Minh Anh (`a65f410`), Trần Thị Anh Thư (`071c557`) và phần rà soát kỹ thuật + cân bằng tải tuần của Đặng Xuân Minh (Tech Lead); **đang chờ Vũ Tuấn Khanh và Vũ Huy Hoàng rà soát/bổ sung commit `[task03]`** từ tài khoản cá nhân.
 - [x] **C15.** Không commit vào nhánh `main`, không sửa tệp gốc (`README.md`, `.gitignore`, `_template_nhom/`), không đẩy tệp rác (`~$*`, `*.zip`, `node_modules/`...).
   - *Minh chứng:* Kiểm tra `git status` và `git log`: toàn bộ tệp Task 03 nằm trong `nhom07-66httt1/projects/01-nckh/03-uoc-luong-nguon-luc/` trên nhánh `nhom07-66httt1`.
