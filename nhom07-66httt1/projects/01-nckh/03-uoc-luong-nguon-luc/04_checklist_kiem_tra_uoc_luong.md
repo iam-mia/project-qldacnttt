@@ -46,8 +46,8 @@
 
 ## Nhóm D — Kiểm Tra Tính Đồng Bộ Với GitHub Projects Và Kỷ Luật Git
 
-- [ ] **C13.** Trường `Estimate` và `Start Date`/`Target Date` trên **GitHub Projects** (Task 02) đã được cập nhật khớp với kết quả PERT sau cân bằng tải.
-  - *Trạng thái & Hành động:* Đã lập bảng giá trị đồng bộ tại Mục 4.3 của `03_danh_gia_va_can_bang_nguon_luc.md`; **cần nhóm trưởng/thành viên cập nhật trực tiếp lên giao diện GitHub Projects** rồi đánh dấu `[x]` hoàn tất.
+- [x] **C13.** Trường `Estimate` và `Start Date`/`Target Date` trên **GitHub Projects** (Task 02) đã được cập nhật khớp với kết quả PERT sau cân bằng tải.
+  - *Minh chứng:* Đã đồng bộ đầy đủ 22 Issues (`#1`–`#22`) lên GitHub Project #8 (`https://github.com/users/iam-mia/projects/8`) khớp 100% với `Estimate (h)` (`150.00h`), `Assignees` và `Start Date`/`Target Date` tại Mục 4.3 của `03_danh_gia_va_can_bang_nguon_luc.md` và `02-anh-xa-nhiem-vu/01_anh_xa_nhiem_vu_va_github_projects.md`.
 - [ ] **C14.** 100% thành viên có tên trong `danhsachnhom.md` tự tham gia ước lượng phần việc của mình và có ít nhất **01 commit** mang mã `[task03]` từ tài khoản GitHub cá nhân.
   - *Trạng thái & Hành động:* Đã có commit `[task03]` của Phùng Minh Anh (`a65f410`), Trần Thị Anh Thư (`071c557`) và phần rà soát kỹ thuật + cân bằng tải tuần của Đặng Xuân Minh (Tech Lead); **đang chờ Vũ Tuấn Khanh và Vũ Huy Hoàng rà soát/bổ sung commit `[task03]`** từ tài khoản cá nhân.
 - [x] **C15.** Không commit vào nhánh `main`, không sửa tệp gốc (`README.md`, `.gitignore`, `_template_nhom/`), không đẩy tệp rác (`~$*`, `*.zip`, `node_modules/`...).
