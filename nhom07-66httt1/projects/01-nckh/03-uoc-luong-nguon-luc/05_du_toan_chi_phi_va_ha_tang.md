@@ -1,39 +1,43 @@
-# 05. Dự Toán Chi Phí, Hạ Tầng, Dữ Liệu Và Xác Nhận Ước Lượng Phần Việc BA – Dev
+# 05. Ước Lượng Hạ Tầng, Dữ Liệu, Dự Toán Chi Phí Và Phương Án Miễn Phí
 
 > **Nhóm:** `nhom07-66httt1` · **Học phần:** Quản Lý Dự Án Công Nghệ Thông Tin · **Nhiệm vụ:** Task 03 – Ước lượng và Đánh giá nguồn lực  
 > **Đề tài NCKH:** Nghiên cứu hệ thống gợi ý trang phục cá nhân nhằm tối ưu hoá thời gian lựa chọn của người dùng (*SmartOutfit*)  
-> **Người phụ trách tệp:** Vũ Tuấn Khanh (Thành viên / BA – `tuankhanh594`, STT 2) & Vũ Huy Hoàng (Thành viên / Dev – `HuyHoang5906`, STT 4) · **Phiên bản:** 1.1 · **Ngày:** 10/12/2026  
-> **Tài liệu liên kết:** `02-anh-xa-nhiem-vu/01_anh_xa_nhiem_vu_va_github_projects.md` ([Project #8](https://github.com/users/iam-mia/projects/8)), `01_co_cau_va_nang_luc_nguon_luc.md`, `02_bang_uoc_luong_pert_wbs.md`, `03_danh_gia_va_can_bang_nguon_luc.md`, `04_checklist_kiem_tra_uoc_luong.md`.
+> **Người phụ trách tệp:** Vũ Huy Hoàng (Thành viên / Dev – `HuyHoang5906`, STT 4) · **Phiên bản:** 2.0 · **Ngày:** 10/12/2026  
+> **Tài liệu liên kết:** `01_co_cau_va_nang_luc_nguon_luc.md`, `02_bang_uoc_luong_pert_wbs.md` (Mục 4), `03_danh_gia_va_can_bang_nguon_luc.md`, `04_checklist_kiem_tra_uoc_luong.md`, `02-anh-xa-nhiem-vu/01_anh_xa_nhiem_vu_va_github_projects.md` ([Project #8](https://github.com/users/iam-mia/projects/8)).
 
 ---
 
 ## 1. Mục Đích Tài Liệu
 
-Thực hiện theo hướng dẫn tách tệp cho nhóm 05 thành viên của **Task 03**, tài liệu này cụ thể hoá phần **ước lượng nguồn lực phi nhân sự** (Hạ tầng/Thiết bị, Phần mềm/API/CSDL mẫu, Dữ liệu NCKH), **dự toán chi phí theo tuần đã làm phẳng tải** cùng **phương án miễn phí**, đồng thời ghi nhận phần **tự rà soát ước lượng PERT & xác nhận phân công của cả hai vai trò BA (Vũ Tuấn Khanh) và Dev (Vũ Huy Hoàng)** khớp 100% với GitHub Project #8 và bộ tài liệu `01`–`04` (`nhom07-66httt1`).
+Thực hiện theo phân công của **Task 03**, tài liệu này do thành viên **Vũ Huy Hoàng (Dev – `HuyHoang5906`)** phụ trách nhằm cụ thể hoá ước lượng cho **03 nhóm nguồn lực phi nhân sự** (Hạ tầng/Thiết bị, Phần mềm/API/CSDL mẫu `>= 50` món, Dự toán chi phí quy đổi), trình bày **phương án miễn phí `0 VNĐ`** và ghi nhận phần **tự rà soát ước lượng PERT & xác nhận phân công của vai trò Dev** (đáp ứng tiêu chí `C14`), đồng bộ 100% với bộ tài liệu `01`–`04`, `02_bang_uoc_luong_pert_wbs.md` (Mục 4) và GitHub Project #8.
 
 ---
 
-## 2. Ước Lượng Chi Tiết Hạ Tầng Tính Toán & Phần Mềm (`RBS 2.0 & 3.0`)
+## 2. Nhóm 1 – Ước Lượng Hạ Tầng Tính Toán & Thiết Bị Phần Cứng (`RBS 2.0`)
 
-### 2.1. Hạ tầng tính toán và thiết bị phần cứng (`RBS 2.0`)
+### 2.1. Danh mục thiết bị và hạ tầng sử dụng trong 05 tuần
 
 | Mã RBS | Thiết bị / Hạ tầng | Cấu hình tối thiểu thực tế | Số lượng | Thời lượng sử dụng dự kiến (5 tuần) | Mục đích & Gói WBS / Issue sử dụng | Rủi ro & Phương án dự phòng |
 | :-: | :--- | :--- | :-: | :-: | :--- | :--- |
-| **2.1** | Laptop cá nhân thành viên | CPU Intel Core i5 / AMD Ryzen 5 trở lên, RAM 8–16 GB, SSD >= 256 GB | 05 máy | ~`150.00 giờ` tổng (`~30 giờ/máy` chưa gồm dự phòng) | Soạn tài liệu Markdown, chạy Git, chạy thử cục bộ (`#1`–`#22`). | Nếu 01 máy hỏng đột xuất: code/tài liệu đã đồng bộ trên GitHub nhánh `nhom07-66httt1`, mượn máy thành viên khác hoặc dùng phòng máy khoa để demo. |
-| **2.2** | Môi trường Localhost phục vụ Prototype Web | Node.js >= 18.x, Python >= 3.10, SQLite 3 (tuỳ chọn PostgreSQL 15) | 02 máy chính (Dev & TL) + 01 máy QA | ~`55.00 giờ` vận hành thử nghiệm & demo | Phát triển, tích hợp, kiểm thử hiệu năng `<= 3s` và thực nghiệm (`#12`–`#19`, `#21`). | SQLite dạng file `.db` cục bộ không cần cài dịch vụ phức tạp, dễ đóng gói/chạy lại trên bất kỳ laptop nào. |
-| **2.3** | Thiết bị di động kiểm thử | Điện thoại Android / iOS cá nhân | 05 thiết bị | ~`6.00 giờ` kiểm thử responsive | Kiểm thử hiển thị giao diện Next.js + Tailwind CSS trên màn hình nhỏ (`#14`, `#17`, `#19`). | Dùng chế độ Device Toolbar (DevTools) trên trình duyệt Chrome/Edge nếu thiếu máy vật lý. |
+| **2.1** | Laptop cá nhân thành viên | CPU Intel Core i5 / AMD Ryzen 5 trở lên, RAM 8–16 GB, SSD >= 256 GB | 05 máy | ~`150.00 giờ` tổng (`~30 giờ/máy` chưa gồm dự phòng) | Soạn tài liệu Markdown, chạy Git, chạy thử cục bộ (`#1`–`#22`). | Nếu 01 máy hỏng đột xuất: mã nguồn/tài liệu đã đồng bộ trên GitHub nhánh `nhom07-66httt1`, mượn máy thành viên khác hoặc dùng phòng máy khoa để demo. |
+| **2.2** | Môi trường Localhost phục vụ Prototype Web | Node.js >= 18.x, Python >= 3.10, SQLite 3 (tuỳ chọn PostgreSQL 15) | 02 máy chính (Dev & TL) + 01 máy QA | ~`55.00 giờ` vận hành thử nghiệm & demo | Phát triển, tích hợp, kiểm thử hiệu năng `<= 3s` và thực nghiệm (`#12`–`#19`, `#21`). | SQLite dạng file `.db` cục bộ không cần cài dịch vụ phức tạp, dễ đóng gói và chạy lại trên bất kỳ laptop nào. |
+| **2.3** | Thiết bị di động kiểm thử | Điện thoại Android / iOS cá nhân | 05 thiết bị | ~`6.00 giờ` kiểm thử responsive | Kiểm thử hiển thị giao diện Next.js + Tailwind CSS trên màn hình nhỏ (`#14`, `#17`, `#19`). | Dùng chế độ Device Toolbar (DevTools) trên trình duyệt Chrome/Edge nếu thiếu thiết bị vật lý. |
 
 > *Ghi chú phạm vi (`C03`, `C12`):* Vì mô hình gợi ý của đề tài là **Rule-based + Scoring cá nhân hoá** (không huấn luyện Computer Vision hay Deep Learning), dự án **không** phát sinh nhu cầu thuê GPU Cloud (Colab Pro/Kaggle/VPS).
 
-**Chi tiết cấu hình & định mức môi trường lập trình Prototype Web (Dev – `HuyHoang5906`):**
+### 2.2. Chi tiết cấu hình & định mức môi trường lập trình Prototype Web cục bộ
 
-| Thành phần môi trường cục bộ | Cổng / Giao thức vận hành | Dung lượng đĩa cục bộ ước tính | Tài nguyên RAM/CPU tiêu thụ | Ghi chú kỷ thuật & Kiểm soát Git |
+| Thành phần môi trường cục bộ | Cổng / Giao thức vận hành | Dung lượng đĩa cục bộ ước tính | Tài nguyên RAM/CPU tiêu thụ | Ghi chú kỹ thuật & Kiểm soát Git |
 | :--- | :---: | :---: | :---: | :--- |
 | **Frontend Dev Server** (`Next.js + Tailwind CSS`, Node.js `>= 18.x`) | `http://localhost:3000` | `~400–600 MB` (gồm `node_modules`) | `~350–600 MB` RAM | Không commit `node_modules/` (`.gitignore`); chỉ push mã nguồn & `package.json`. |
 | **Backend API & Swagger UI** (`FastAPI + Uvicorn`, Python `>= 3.10`) | `http://localhost:8000` (`/docs`) | `~150–250 MB` (gồm `venv`) | `~100–200 MB` RAM | Không commit `venv/`, `.env`; cung cấp `requirements.txt` & `.env.example`. |
 | **CSDL & Thư mục ảnh mẫu** (`SQLite 3` + ảnh nén cục bộ) | File `.db` cục bộ (tương thích `PostgreSQL 15`) | `~50–100 MB` (ảnh) + `< 5 MB` (`.db`) | Không đáng kể | Tổng dung lượng toàn workspace Dev `< 1.5 GB`, chạy mượt trên laptop RAM 8 GB. |
 
-### 2.2. Phần mềm, công cụ quản lý và API bên thứ ba (`RBS 3.1 – 3.3`)
+---
+
+## 3. Nhóm 2 – Ước Lượng Phần Mềm, API & Cơ Sở Dữ Liệu Mẫu `>= 50` Món (`RBS 3.0`)
+
+### 3.1. Phần mềm, công cụ quản lý, thư viện mã nguồn mở và API (`RBS 3.1 – 3.3`)
 
 | Mã RBS | Phần mềm / Công cụ / API | Giấy phép & Hạn mức | Định mức sử dụng dự kiến | Chi phí thực tế | Phương án thay thế nếu vượt hạn mức |
 | :-: | :--- | :--- | :--- | :---: | :--- |
@@ -43,37 +47,23 @@ Thực hiện theo hướng dẫn tách tệp cho nhóm 05 thành viên của **
 | **3.2** | Python FastAPI, Uvicorn, SQLAlchemy / SQLite | Mã nguồn mở (MIT/BSD) | 01 dự án `src/backend/` (~`150–250 MB` trong `venv` cục bộ; không push lên Git) | **0 VNĐ** | Đã cấu hình `.gitignore` loại trừ `venv/` và `.env`. |
 | **3.3** | Dữ liệu bối cảnh thời tiết (Chọn/giả lập + tuỳ chọn OpenWeatherMap Free) | Free Tier (60 calls/phút, 1.000.000 calls/tháng) | `~15` kịch bản thời tiết chuẩn hoặc `< 500` lượt gọi API trong đợt test Tuần 3–4 | **0 VNĐ** | Mặc định chạy bộ chọn bối cảnh/giả lập nội bộ (hoạt động 100% offline, không lo lỗi mạng hoặc hết quota khi bảo vệ). |
 
-### 2.3. Tổng hợp phương án miễn phí & Dự phòng kỹ thuật (0 VNĐ)
-
-| Hạng mục rủi ro / Giới hạn | Phương án miễn phí chính (`0 VNĐ`) | Phương án dự phòng offline / thay thế tức thời |
-| :--- | :--- | :--- |
-| **Thuê máy chủ Cloud / Hosting / Tên miền** | Trình diễn trực tiếp trên `localhost:3000` & `localhost:8000` theo phạm vi Prototype (`C3`, `C4`). | Đóng gói `README.md` + `.env.example` để chạy lại trên bất kỳ laptop nào của 5 thành viên trong `< 5 phút`. |
-| **CSDL Cloud trả phí (RDS / Managed Postgres)** | Dùng **SQLite 3** dạng file cục bộ (hỗ trợ sẵn trong Python) với schema chuẩn ORM tương thích **PostgreSQL 15**. | Có thể chạy PostgreSQL 15 local miễn phí nếu cần kiểm chứng tương thích SQL nâng cao. |
-| **Lưu trữ ảnh đám mây (AWS S3 / Cloudinary)** | Lưu tệp ảnh món đồ đã nén (`.webp`/`.jpg`, `<= 1–2 MB`/ảnh) tại thư mục cục bộ trong `src/backend/` phục vụ qua FastAPI StaticFiles. | Không phụ thuộc giới hạn băng thông hay dung lượng miễn phí của dịch vụ lưu trữ bên thứ ba. |
-| **API thời tiết bên ngoài (OpenWeatherMap Free)** | Gói miễn phí 60 calls/phút, tách qua tầng service riêng để dễ bật/tắt bằng biến môi trường `.env`. | Chuyển ngay sang chế độ **chọn/giả lập thời tiết cục bộ** (15+ kịch bản chuẩn) khi mất mạng hoặc hết quota. |
-| **Phòng kiểm thử đa thiết bị trả phí (BrowserStack)** | Dùng 05 điện thoại Android/iOS cá nhân của nhóm để test responsive. | Dùng **Chrome/Edge DevTools Device Toolbar** mô phỏng nhiều kích thước màn hình hoàn toàn miễn phí. |
-
----
-
-## 3. Ước Lượng Chi Tiết Nguồn Lực Dữ Liệu NCKH (`RBS 3.4` – Trọng Tâm BA)
+### 3.2. Nguồn lực dữ liệu NCKH & Cấu trúc kỹ thuật CSDL mẫu `>= 50` món (`RBS 3.4`)
 
 | Hạng mục dữ liệu | WBS / `#Issue` | Quy mô định lượng tối thiểu | Khối lượng / Dung lượng ước tính | Nguồn & Tính hợp pháp | Người chịu trách nhiệm |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| **1. Dữ liệu tủ đồ mẫu (`seed data`)** | `3.1` / `#12` | `>= 50` món đồ đa dạng (áo, quần/váy, áo khoác, giày/phụ kiện) thuộc `>= 02` hồ sơ mẫu (`>= 20` món/hồ sơ) | `>= 50` bản ghi SQL + `50–100 MB` ảnh nén nhẹ (`.jpg`/`.webp`) | Nhóm tự chụp hoặc biên soạn ảnh mẫu phi thương mại, gắn thủ công `>= 5` thuộc tính chuẩn. | TL (`4h`), Dev (`2h`), **BA (`2h`)** |
-| **2. Phiếu khảo sát trước sử dụng (Baseline)** | `2.2` / `#8` | `>= 10` người tham gia (sinh viên/người đi làm trẻ) | 01 biểu mẫu Google Forms (10–12 câu hỏi), thu thập thời gian chọn đồ truyền thống (10–20 phút/ngày) | Khảo sát tự nguyện, ẩn danh 100% thông tin định danh cá nhân. | **BA (`6h` tổng gói `2.2`)** |
-| **3. Dữ liệu thực nghiệm Prototype Web** | `4.4` / `#19`, `5.1` / `#20` | `>= 10` người dùng thử nghiệm, mỗi người dùng đánh giá `>= 3` bộ phối | `>= 10` hồ sơ thử nghiệm + `>= 30` lượt đánh giá Thích/Không thích + log lịch sử chọn mặc | Đo trực tiếp trên `localhost` với sự hướng dẫn của BA & QA; dữ liệu xuất CSV/JSON phục vụ phân tích `MT3`, `MT4`, `MT5`. | **BA (`5h`)** & QA (`3h`) mỗi gói |
+| **1. Dữ liệu tủ đồ mẫu (`seed data`)** | `3.1` / `#12` | `>= 50` món đồ đa dạng thuộc `>= 02` hồ sơ mẫu (`>= 20` món/hồ sơ) | `>= 50` bản ghi SQL + `50–100 MB` ảnh nén nhẹ (`.jpg`/`.webp`, `<= 1–2 MB`/ảnh) | Nhóm tự chụp hoặc biên soạn ảnh mẫu phi thương mại, gắn thủ công `>= 5` thuộc tính chuẩn. | TL (`4h`), **Dev (`2h`)**, BA (`2h`) |
+| **2. Phiếu khảo sát trước sử dụng (Baseline)** | `2.2` / `#8` | `>= 10` người tham gia (sinh viên/người đi làm trẻ) | 01 biểu mẫu Google Forms (10–12 câu hỏi), thu thập thời gian chọn đồ truyền thống | Khảo sát tự nguyện, ẩn danh 100% thông tin định danh cá nhân. | BA (`6h` tổng gói `2.2`) |
+| **3. Dữ liệu thực nghiệm Prototype Web** | `4.4` / `#19`, `5.1` / `#20` | `>= 10` người dùng thử nghiệm, mỗi người đánh giá `>= 3` bộ phối | `>= 10` hồ sơ thử nghiệm + `>= 30` lượt đánh giá Thích/Không thích + log lịch sử mặc | Đo trực tiếp trên `localhost`; dữ liệu xuất CSV/JSON phục vụ phân tích `MT3`, `MT4`, `MT5`. | BA (`5h`) & QA (`3h`) mỗi gói |
 
-> **Đánh giá tính khả thi dữ liệu khảo sát (`C12`):** Với quy mô `>= 10` người dùng thử trong lớp `66HTTT1` và bạn bè cùng khoa, thời gian tiếp cận và hướng dẫn mỗi người chỉ khoảng `20–30 phút` (tổng ~`5.0` giờ công cho 10 người), hoàn toàn khả thi trong khung `8.00 giờ` của `#19` (WBS `4.4`) mà không phát sinh chi phí thuê người dùng thử.
-
-**Chi tiết cấu trúc kỹ thuật CSDL tủ đồ mẫu `>= 50` món đồ (`#12` / WBS `3.1` – Dev & Tech Lead):**
+**Chi tiết cấu trúc kỹ thuật CSDL tủ đồ mẫu `>= 50` món đồ (`#12` / WBS `3.1`):**
 - **Phân bổ chủng loại tối thiểu (`>= 50` món):** Áo (`>= 18` món: sơ mi, thun, polo, len...), Quần/Váy (`>= 14` món: jeans, kaki, quần âu, chân váy...), Áo khoác (`>= 8` món: blazer, cardigan, hoodie, áo gió...), Giày & Phụ kiện (`>= 10` món: sneaker, giày tây/búp bê, túi/mũ).
 - **Chuẩn hoá thuộc tính & hồ sơ mẫu:** Mỗi món đồ gắn tối thiểu **05 thuộc tính chuẩn** (`loại đồ`, `màu sắc`, `chất liệu`, `mùa/khoảng nhiệt độ`, `mức độ trang trọng`) kèm ảnh `.webp`/`.jpg` đã nén; nạp vào tối thiểu **02 hồ sơ người dùng mẫu** (mỗi hồ sơ `>= 20` món đồ) qua script `seed` để đảm bảo API gợi ý luôn trả về `>= 3` bộ phối hợp lệ trong `<= 3 giây`.
 
 ---
 
-## 4. Dự Toán Ngân Sách Chi Tiết Theo Thành Viên Và Theo Tuần (`RBS 4.0`)
+## 4. Nhóm 3 – Dự Toán Chi Phí Quy Đổi Và Ngân Sách Thực Chi (`RBS 4.0`)
 
-Theo ràng buộc `C4` trong `02_tuyen_bo_pham_vi.md`, dự án có **ngân sách tiền mặt thực chi = 0 VNĐ**. Bảng dưới đây mô phỏng dự toán chi phí nhân công quy đổi giả định khớp 100% với đơn giá trong `02_bang_uoc_luong_pert_wbs.md` (Mục 4.2) và bảng phân bổ giờ công đã làm phẳng đỉnh tuần trong `03_danh_gia_va_can_bang_nguon_luc.md` (Mục 4.2):
+Theo ràng buộc `C4` trong `02_tuyen_bo_pham_vi.md`, dự án có **ngân sách tiền mặt thực chi = 0 VNĐ**. Bảng dưới đây mô phỏng dự toán chi phí quy đổi giả định khớp 100% với đơn giá trong `02_bang_uoc_luong_pert_wbs.md` (Mục 4.2) và bảng phân bổ giờ công đã làm phẳng đỉnh tuần trong `03_danh_gia_va_can_bang_nguon_luc.md` (Mục 4.2):
 
 ### 4.1. Dự toán chi phí quy đổi theo 05 tuần thực hiện (Đã Resource Smoothing)
 
@@ -98,19 +88,16 @@ Theo ràng buộc `C4` trong `02_tuyen_bo_pham_vi.md`, dự án có **ngân sác
 
 ---
 
-## 5. Xác Nhận Tự Ước Lượng Phần Việc Của Thành Viên BA (Vũ Tuấn Khanh – `C14`)
+## 5. Phương Án Miễn Phí & Dự Phòng Kỹ Thuật (`0 VNĐ` – Đáp Ứng `C4`, `C12`)
 
-Đối chiếu với quỹ giờ khả dụng của **Vũ Tuấn Khanh (`tuankhanh594`)** tại `01_co_cau_va_nang_luc_nguon_luc.md` (`41.25 giờ` toàn dự án, tối đa `8.25 giờ/tuần`), lịch thực hiện và mốc GitHub Issues tại `02-anh-xa-nhiem-vu/01_anh_xa_nhiem_vu_va_github_projects.md` được xác nhận như sau:
-
-| Mã WBS | `#Issue` | Nội dung phần việc BA đảm nhiệm | Tuần | Mốc ngày (`Start – Target`) | Giờ công sau làm phẳng (`E`) | Quỹ tuần BA | Trạng thái & Xác nhận khả thi |
-| :-: | :-: | :--- | :-: | :---: | :---: | :---: | :--- |
-| **1.2** | `#2` | Nghiên cứu bối cảnh, mục tiêu SMART & các bên liên quan (`01`) | 1 | `2026-12-05` – `2026-12-11` | **4.00 giờ** | 8.25h | **Done (`Closed`)** – Đạt `48.48%` quỹ tuần. |
-| **2.2** | `#8` | Đặc tả yêu cầu nghiệp vụ chi tiết & thiết kế bảng khảo sát người dùng | 2 | `2026-12-12` – `2026-12-18` | **6.00 giờ** | 8.25h | **Todo** – Đạt `72.73%` quỹ tuần (`<= 8.25h`). |
-| **3.1** | `#12` | Hỗ trợ nhập thuộc tính dữ liệu tủ đồ mẫu (`>= 20` món trong tổng `>= 50` món) | 3 | `2026-12-19` – `2026-12-25` | **2.00 giờ** | 8.25h | **Todo** – Đạt `24.24%` quỹ tuần, giúp giảm tải cho Dev. |
-| **4.4** | `#19` | Chủ trì triển khai thực nghiệm trên `>= 10` người dùng thử *(cùng QA 3h)* | 4 | `2026-12-26` – `2027-01-01` | **5.00 giờ** | 8.25h | **Todo** – Kết hợp cùng `1.00h` làm sớm khung báo cáo `5.2` = `6.00h` (`72.73%` quỹ tuần). |
-| **5.1** | `#20` | Phân tích số liệu thực nghiệm (`MT3`, `MT4`, `MT5`) & báo cáo thử nghiệm *(cùng QA 3h)* | 5 | `2027-01-02` – `2027-01-08` | **5.00 giờ** | 8.25h | **Todo** – Xử lý thống kê trên Excel/Google Sheets & vẽ biểu đồ. |
-| **5.2** | `#21` | Biên soạn phần kết quả NCKH trong `baocao_doan.pdf` & Slide *(cùng PM 8h)* | 4–5 | `2027-01-02` – `2027-01-08` | **4.00 giờ** *(1h Tuần 4 + 3h Tuần 5)* | 8.25h | **Todo** – Tổng Tuần 5 = `8.00h` (`96.97%` quỹ tuần, không vượt `8.25h`). |
-| **TỔNG** | **6 Issues** | **Toàn bộ phần việc BA (5 tuần)** | **1–5** | `2026-12-05` – `2027-01-08` | **26.00 giờ** | **41.25h** | **`Utilization = 63.03%` (Optimal) – 100% tuần `<= 8.25h`.** |
+| Hạng mục rủi ro / Giới hạn | Phương án miễn phí chính (`0 VNĐ`) | Phương án dự phòng offline / thay thế tức thời |
+| :--- | :--- | :--- |
+| **Thuê máy chủ Cloud / Hosting / Tên miền** | Trình diễn trực tiếp trên `localhost:3000` & `localhost:8000` theo phạm vi Prototype (`C3`, `C4`). | Đóng gói `README.md` + `.env.example` để chạy lại trên bất kỳ laptop nào của 5 thành viên trong `< 5 phút`. |
+| **CSDL Cloud trả phí (RDS / Managed Postgres)** | Dùng **SQLite 3** dạng file cục bộ (hỗ trợ sẵn trong Python) với schema chuẩn ORM tương thích **PostgreSQL 15**. | Có thể chạy PostgreSQL 15 local miễn phí nếu cần kiểm chứng tương thích SQL nâng cao. |
+| **Lưu trữ ảnh đám mây (AWS S3 / Cloudinary)** | Lưu tệp ảnh món đồ đã nén (`.webp`/`.jpg`, `<= 1–2 MB`/ảnh) tại thư mục cục bộ trong `src/backend/` phục vụ qua FastAPI StaticFiles. | Không phụ thuộc giới hạn băng thông hay dung lượng miễn phí của dịch vụ lưu trữ bên thứ ba. |
+| **API thời tiết bên ngoài (OpenWeatherMap Free)** | Gói miễn phí 60 calls/phút, tách qua tầng service riêng để dễ bật/tắt bằng biến môi trường `.env`. | Chuyển ngay sang chế độ **chọn/giả lập thời tiết cục bộ** (15+ kịch bản chuẩn) khi mất mạng hoặc hết quota. |
+| **Phòng kiểm thử đa thiết bị trả phí (BrowserStack)** | Dùng 05 điện thoại Android/iOS cá nhân của nhóm để kiểm thử responsive. | Dùng **Chrome/Edge DevTools Device Toolbar** mô phỏng nhiều kích thước màn hình hoàn toàn miễn phí. |
+| **Hỏng máy tính cá nhân đột xuất** | Đồng bộ mã nguồn/tài liệu liên tục trên GitHub nhánh `nhom07-66httt1`. | Mượn laptop thành viên khác hoặc sử dụng máy tính tại phòng thực hành khoa để chạy demo. |
 
 ---
 
