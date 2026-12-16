@@ -50,7 +50,7 @@ Toàn bộ commit của Task 02 và Task 03 đều gắn `Refs #7` (gói `2.1` �
 | Tệp trong `02-anh-xa-nhiem-vu/` | Người thực hiện | Commit | Trạng thái |
 | :--- | :--- | :--- | :-: |
 | `01_anh_xa_nhiem_vu_va_github_projects.md` | `iam-mia` (PM) | `4044e50` | Đã nộp |
-| `02_bao_cao_tien_do_va_issue_ba.md` (tệp này) | `tuankhanh594` (BA) | commit `[task02] lap bao cao tien do va xac nhan issue BA` | Đã nộp |
+| `02_bao_cao_tien_do_va_issue_ba.md` (tệp này) | `tuankhanh594` (BA) | `45a50a6` | Đã nộp |
 | `03_xac_nhan_issue_dev.md` | `HuyHoang5906` (Dev) | `5ca1c47` | Đã nộp |
 | `04_xac_nhan_issue_tech_lead.md` | `XuanMinh833` (TL) | `1483107` | Đã nộp |
 | `05_xac_nhan_issue_qa.md` | `ahnhtu22` (QA) | `591abec` | Đã nộp |
@@ -64,7 +64,7 @@ Toàn bộ commit của Task 02 và Task 03 đều gắn `Refs #7` (gói `2.1` �
 | `03_danh_gia_va_can_bang_nguon_luc.md` | `ahnhtu22` (QA), `XuanMinh833` (TL) làm phẳng tải | `071c557`, `2c65975` | Đã nộp |
 | `04_checklist_kiem_tra_uoc_luong.md` | `ahnhtu22` (QA), cập nhật bởi `XuanMinh833` (TL), `iam-mia` (PM – C13) | `071c557`, `2c65975`, `4044e50` | Đã nộp |
 | `05_du_toan_chi_phi_va_ha_tang.md` | `tuankhanh594` (BA), `HuyHoang5906` (Dev) | `9754a2d`, `105077d`, `6872765` | Đã nộp |
-| `06_danh_gia_du_lieu_khao_sat.md` | `tuankhanh594` (BA) | commit `[task03] danh gia kha thi du lieu khao sat nguoi dung` | Đã nộp |
+| `06_danh_gia_du_lieu_khao_sat.md` | `tuankhanh594` (BA) | `ab78385` | Đã nộp |
 
 ### 3.3. Điều kiện đóng Issue `#7`
 
