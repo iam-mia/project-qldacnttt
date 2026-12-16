@@ -57,3 +57,28 @@ Nhóm áp dụng điều chuyển RACI trên các gói công việc khối lư�
 | **Tổng theo tuần** | **42.75h** | **28.00** | **29.00** | **29.00** | **34.00** | **36.00** | **40.50** | **40.50** | **43.00** | **280.00h** |
 
 *(Ghi chú: Tuần 8 là tuần tổng kết bảo vệ nên PM, BA, QA có thể đẩy sớm 2–5h phần viết khung báo cáo NCKH & biểu đồ từ Tuần 6–7 để giữ mức tải thực tế mọi tuần $\le$ quỹ tuần.)*
+
+### 2.3. Chi tiết điều chuyển giảm tải (Trước / Sau cân bằng)
+
+| Thành viên | Utilization trước | Utilization sau | Giờ điều chuyển | Kỹ thuật & Cách xử lý (Ngày cập nhật: 16/12/2026) |
+| :--- | :---: | :---: | :---: | :--- |
+| **Vũ Huy Hoàng (Dev)** | **152.78%** (`110h`) | **83.33%** (`60h`) | `-50.00h` | **Resource Leveling + Smoothing:** Chuyển 14h dữ liệu `3.1` sang BA (`10h`) + TL (`4h`); chia đôi `3.2` (`14h` sang TL); chuyển `8h` Frontend `3.3` & `4h` `4.1` sang TL; chuyển `8h` tài liệu `4.3` sang PM + `2h` QA. |
+| **Đặng Xuân Minh (TL)** | **43.06%** (`31h`) | **84.72%** (`61h`) | `+30.00h` | Tiếp nhận phần script DB `3.1` (`4h`), Engine gợi ý `3.2` (`14h`), hỗ trợ Frontend `3.3` (`8h`) và tinh chỉnh trọng số `4.1` (`4h`). |
+| **Vũ Tuấn Khanh (BA)** | **65.15%** (`43h`) | **80.30%** (`53h`) | `+10.00h` | Tiếp nhận khâu thu thập, làm sạch & gán nhãn `>= 50` món đồ (`3.1`: `10h`); nhường `4h` phân tích/khảo sát cho QA ở `4.4` (`4h`) và `5.1` (`4h`), nhận `8h` viết slide/kết quả `5.2`. |
+| **Phùng Minh Anh (PM)** | **69.44%** (`50h`) | **77.78%** (`56h`) | `+6.00h` | Tham gia đồng điều phối tích hợp & họp rủi ro `3.4` (`6h`), viết lại tài liệu hướng dẫn `4.3` (`8h`), chia sẻ `8h` của `5.2` cho BA. |
+| **Trần Thị Anh Thư (QA)** | **76.67%** (`46h`) | **83.33%** (`50h`) | `+4.00h` | Nhường `6h` họp rủi ro `3.4` cho PM; tham gia kiểm thử hồi quy `4.3` (`2h`), thực nghiệm `4.4` (`4h`) và phân tích số liệu `5.1` (`4h`). |
+
+---
+
+## 3. Đánh Giá Khả Thi (Trả Lời 5 Câu Hỏi Bắt Buộc)
+
+1. **Dataset có nguồn tải hợp pháp, giấy phép phù hợp không?**
+   - **Có.** Toàn bộ bộ dữ liệu tủ đồ mẫu (`>= 50` món đồ cho `>= 02` hồ sơ tại Issue `#12` / WBS `3.1`) và dữ liệu khảo sát người dùng (`>= 10` người tại Issue `#19` / WBS `4.4`) đều do nhóm tự chụp/tạo mới và thu thập có sự đồng ý, ẩn danh hoàn toàn theo quy chuẩn tại `02_tuyen_bo_pham_vi.md`, không sử dụng bộ dữ liệu thương mại có bản quyền.
+2. **Số bản ghi đã gán nhãn có phù hợp thời gian không?**
+   - **Phù hợp.** Gói `3.1` (`16.00h`) phân bổ `10.00h` cho BA thu thập, làm sạch ảnh và gán 5 thuộc tính cơ bản cho `>= 50` món (`~0.18h/món` theo Spike thực nghiệm 10 mẫu, cộng `4.00h` script seed của Tech Lead và `2.00h` chuẩn hóa ảnh của Dev), hoàn thành gọn trong Tuần 4–5.
+3. **GPU/VRAM/RAM có đủ cho huấn luyện thử nghiệm không?**
+   - **Hoàn toàn đủ.** Hệ thống dùng thuật toán gợi ý **Rule-based + Scoring cá nhân hóa** (`SP2`, không huấn luyện Deep Learning/Computer Vision thuộc danh mục *Out-of-Scope* tại `02_tuyen_bo_pham_vi.md`). 05 Laptop cá nhân của nhóm (RAM 8–16 GB, CPU Core i5/Ryzen 5+) chạy mượt toàn bộ Next.js + FastAPI + SQLite trên `localhost`.
+4. **API/Hosting có nằm trong ngân sách không?**
+   - **Nằm trọn trong ngân sách `0 VNĐ`** (`C4` tại `02_tuyen_bo_pham_vi.md`, chi tiết ở `05_du_toan_chi_phi_va_ha_tang.md`). Demo và thực nghiệm chạy cục bộ (`localhost`) hoặc dùng gói miễn phí Vercel / Render / OpenWeatherMap Free Tier.
+5. **Nếu hết hạn mức miễn phí, phương án thay thế nào đang sẵn sàng?**
+   - Với **API thời tiết (OpenWeatherMap Free Tier — 60 calls/phút):** hệ thống đã thiết kế sẵn bộ chọn/giả lập bối cảnh thời tiết cục bộ (`Issue #13`, `03_wbs_phan_ra_cong_viec.md` mục 3.2) làm phương án dự phòng tức thì, đảm bảo kiểm thử và demo không bao giờ bị gián đoạn. Với **Hosting (Render ngủ đông):** chạy trực tiếp trên `localhost` kết hợp `ngrok`/mạng nội bộ khi thực nghiệm.

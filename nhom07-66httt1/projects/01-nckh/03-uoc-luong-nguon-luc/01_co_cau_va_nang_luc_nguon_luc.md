@@ -78,19 +78,24 @@ Toàn bộ nguồn lực phục vụ đề tài NCKH **SmartOutfit** trong khung
 | **K7. Kiểm thử phần mềm (Test Plan, Test Cases, QA)** | 3 | 3 | 3 | 3 | **4** | 3 |
 | **K8. Viết báo cáo NCKH & Thuyết trình** | **4** | **4** | 3 | 3 | 4 | 3 |
 
-*(Nhận xét sơ bộ để `03_danh_gia_va_can_bang_nguon_luc.md` phân tích sâu: Kỹ năng `K3`, `K4` phụ thuộc cao vào Tech Lead Đặng Xuân Minh; kỹ năng `K6` tập trung chính ở Dev Vũ Huy Hoàng — cần bố trí cơ chế cặp/dự phòng để tránh điểm nghẽn đơn điểm SPOF.)*
+*(Nhận xét sơ bộ: Kỹ năng `K3`, `K4` phụ thuộc cao vào Tech Lead Đặng Xuân Minh; kỹ năng `K6` tập trung chính ở Dev Vũ Huy Hoàng — cần bố trí cơ chế cặp/dự phòng để tránh điểm nghẽn đơn điểm SPOF.)*
+
+### 3.1. Bảng phân tích Skill Gap, giờ đào tạo dự kiến & cặp ghép Pair Work
+
+| Kỹ năng / Gap | Gói WBS liên quan | Thành viên thiếu hụt / SPOF | Giờ đào tạo / Spike dự kiến | Cặp ghép Pair Work & Biện pháp khắc phục |
+| :--- | :---: | :--- | :---: | :--- |
+| **K3, K4** (ERD, API & Thuật toán gợi ý Python) | `2.3`, `2.4`, `3.2` | Dev đạt `3/5`; 3 thành viên khác `2/5` (SPOF ở Tech Lead `4/5`) | `3.00h` (đã tính trong `2.4` & `3.2`) | Ghép cặp **Tech Lead (`XuanMinh833`) + Dev (`HuyHoang5906`)** ngay từ `3.2` để Dev nắm trọn logic scoring. |
+| **K5, K6** (FastAPI + Next.js / Tailwind CSS) | `3.2`, `3.3`, `4.1` | Tech Lead `K6 = 3/5` (SPOF ở Dev `K6 = 4/5`) | `2.00h` (dựng khung component chuẩn) | Ghép cặp **Dev (`HuyHoang5906`) + Tech Lead (`XuanMinh833`)** chia đôi Backend và hỗ trợ Frontend `8h` ở `3.3`. |
+| **K2, K7** (Khảo sát, dữ liệu & Kiểm thử QA) | `3.1`, `4.2`, `4.4`, `5.1` | Cần đồng bộ giữa BA (`K7=3`) và QA (`K2=3`) | `1.50h` (hướng dẫn kịch bản đo baseline) | Ghép cặp **BA (`tuankhanh594`) + QA (`ahnhtu22`)** trong thu thập thực nghiệm (`4.4`) và phân tích (`5.1`). |
 
 ---
 
-## 4. Thống Kê Hạ Tầng, Phần Mềm & Dữ Liệu Hiện Có
+## 4. Thống Kê Hạ Tầng, Công Cụ Và Dữ Liệu Hiện Có
 
-| Nhóm RBS | Tài nguyên hiện có của nhóm | Thông số / Phiên bản | Trạng thái sẵn sàng |
-| :--- | :--- | :--- | :---: |
-| **Hardware** | 05 Laptop cá nhân của 5 thành viên | CPU Intel Core i5/Ryzen 5 trở lên, RAM 8–16 GB, SSD >= 256 GB | Sẵn sàng 100% |
-| **Hardware** | Thiết bị kiểm thử di động | Điện thoại Android / iOS cá nhân (kiểm thử responsive) | Sẵn sàng 100% |
-| **Software** | IDE & Quản lý mã nguồn | VS Code, Git, GitHub (kho Fork `iam-mia/project-qldacnttt`, nhánh `nhom07-66httt1`) | Sẵn sàng 100% |
-| **Software** | Frontend & Backend Stack | Node.js >= 18.x (Next.js + Tailwind CSS), Python >= 3.10 (FastAPI), SQLite 3 / PostgreSQL 15 | Miễn phí, mã nguồn mở |
-| **Software** | Công cụ thiết kế & QLDA | Draw.io (ERD/WBS), Markdown, Excel / Google Sheets, PowerPoint | Sẵn sàng 100% |
-| **Data & API** | Dữ liệu tủ đồ mẫu & Thời tiết | Tự biên soạn `>= 50` món đồ mẫu (`seed data`); bối cảnh thời tiết chọn/giả lập ổn định (hoặc OpenWeatherMap Free Tier) | Cần xây dựng ở Tuần 2–3 |
-| **Budget** | Ngân sách tiền mặt | **0 VNĐ** (không dùng Cloud/API trả phí; demo cục bộ trên `localhost`) | Phù hợp sinh viên |
+| Loại nguồn lực | Chi tiết | Khả năng cung ứng | Giới hạn / Ràng buộc |
+| :--- | :--- | :--- | :--- |
+| **Máy tính / GPU** | 05 Laptop cá nhân (Core i5/Ryzen 5+, RAM 8–16 GB, SSD >= 256 GB) + 05 điện thoại | Có sẵn 100%, chạy mượt Next.js + FastAPI + SQLite cục bộ | Không có GPU rời chuyên dụng → không dùng Deep Learning/CV (thuộc Out-of-Scope). |
+| **Cloud / Hosting** | Chạy `localhost` khi demo & thực nghiệm; tùy chọn deploy miễn phí Vercel / Render | Miễn phí (0 VNĐ), đủ phục vụ demo và >= 10 người dùng thử | Render Free Tier tự ngủ đông sau 15 phút không truy cập; Vercel giới hạn 100 GB bandwidth/tháng. |
+| **API / Dữ liệu** | Bộ dữ liệu tự tạo `>= 50` món đồ + Thời tiết giả lập chuẩn hoá / OpenWeatherMap Free Tier | Có sẵn / tự biên soạn hợp pháp, không vướng bản quyền | OpenWeatherMap Free Tier giới hạn 60 calls/phút, 1.000.000 calls/tháng. |
+| **Phần mềm / Tooling** | VS Code, Git/GitHub, GitHub Projects, Draw.io, Google Forms, Node.js 18+, Python 3.10+ | Miễn phí / Tài khoản giáo dục | Không phát sinh chi phí bản quyền; giới hạn lưu trữ GitHub repo chuẩn. |
 
