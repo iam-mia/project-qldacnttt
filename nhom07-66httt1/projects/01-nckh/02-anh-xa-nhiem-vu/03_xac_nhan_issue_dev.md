@@ -57,7 +57,7 @@ Tôi xác nhận đã tiếp nhận đầy đủ các GitHub Issues được ph�
 | **Tổng** | **45.00h** | **36.00h** | **100% tuần `<= 9.00h`, tổng `Utilization = 80.00%` (Optimal).** | **Optimal** |
 
 ### 3.2. Kiểm soát gói rủi ro PERT cao & Điểm nghẽn đơn điểm (SPOF)
-1. **Kiểm soát 02 gói bất định cao (`#13` `\sigma = 1.33h`, `#14` `\sigma = 1.00h`):** Khởi tạo khung Backend/Frontend ngay trong Tuần 2 ngay khi Tech Lead chốt hợp đồng API (`#9`), chia component rõ ràng để phát hiện sớm lỗi tích hợp trước mốc `#15`.
+1. **Kiểm soát 02 gói bất định cao (`#13` `\sigma = 2.33h`, `#14` `\sigma = 2.00h`):** Khởi tạo khung Backend/Frontend ngay trong Tuần 2 ngay khi Tech Lead chốt hợp đồng API (`#9`), chia component rõ ràng để phát hiện sớm lỗi tích hợp trước mốc `#15`.
 2. **Dự phòng `SPOF-01` (Frontend Next.js):** Giao diện sử dụng component Tailwind CSS chuẩn và đẩy commit thường xuyên lên nhánh `nhom07-66httt1` để Tech Lead (`XuanMinh833`, `K6 = 3`) có thể tiếp quản ngay khi Dev bận đột xuất.
 3. **Phối hợp `SPOF-02` (Engine gợi ý) & Kiểm thử (`#15`, `#17`):** Tham gia *Pair Work* cùng Tech Lead ở `#13` và `#16` để nắm vững công thức scoring, đồng thời phản hồi/vá lỗi nhanh theo mức độ ưu tiên từ Test Report của QA (`ahnhtu22`).
 

@@ -17,13 +17,13 @@ Tôi xác nhận đã tiếp nhận đầy đủ các GitHub Issues được ph�
 
 | GitHub Issue | Mã WBS | Milestone (Tuần) | Thời gian (`Start` → `Target`) | Vai trò Tech Lead & Phối hợp | Giờ công TL (`E`) / Tổng Issue | `\sigma` (PERT) | Sản phẩm |
 | :-: | :-: | :-: | :---: | :--- | :-: | :-: | :-: |
-| **`#9`** | `2.3` | Tuần 2 | `2026-12-12` → `2026-12-18` | Phụ trách chính (**A/R**) | **6.00h** / 6.00h | `0.67h` | `SP3` |
-| **`#10`** | `2.4` | Tuần 2 | `2026-12-12` → `2026-12-18` | Phụ trách chính (**A/R**) | **7.00h** / 7.00h | `0.67h` | `SP2` |
-| **`#12`** | `3.1` | Tuần 3 | `2026-12-19` → `2026-12-25` | Đồng thực hiện chính (**R**) phần schema/seed, cùng Dev (`2h`) & BA (`2h`) | **4.00h** / 8.00h | `0.67h` | `SP3` |
-| **`#13`** | `3.2` | Tuần 3 | `2026-12-19` → `2026-12-25` | Đồng thực hiện (**R**) Engine gợi ý Python & API gợi ý, cùng Dev (`6h`) | **6.00h** / 12.00h | `1.33h` (**Cao**) | `SP1, SP2` |
-| **`#16`** | `4.1` | Tuần 4 | `2026-12-26` → `2027-01-01` | Phối hợp (**R**) tinh chỉnh trọng số cá nhân hoá & chống lặp, cùng Dev (`6h`) | **2.00h** / 8.00h | `0.67h` | `SP1, SP2` |
+| **`#9`** | `2.3` | Tuần 2 | `2026-12-12` → `2026-12-18` | Phụ trách chính (**A/R**) | **6.00h** / 6.00h | `1.00h` | `SP3` |
+| **`#10`** | `2.4` | Tuần 2 | `2026-12-12` → `2026-12-18` | Phụ trách chính (**A/R**) | **7.00h** / 7.00h | `1.67h` (**Cao**) | `SP2` |
+| **`#12`** | `3.1` | Tuần 3 | `2026-12-19` → `2026-12-25` | Đồng thực hiện chính (**R**) phần schema/seed, cùng Dev (`2h`) & BA (`2h`) | **4.00h** / 8.00h | `1.67h` (**Cao**) | `SP3` |
+| **`#13`** | `3.2` | Tuần 3 | `2026-12-19` → `2026-12-25` | Đồng thực hiện (**R**) Engine gợi ý Python & API gợi ý, cùng Dev (`6h`) | **6.00h** / 12.00h | `2.33h` (**Rất cao**) | `SP1, SP2` |
+| **`#16`** | `4.1` | Tuần 4 | `2026-12-26` → `2027-01-01` | Phối hợp (**R**) tinh chỉnh trọng số cá nhân hoá & chống lặp, cùng Dev (`6h`) | **2.00h** / 8.00h | `1.67h` (**Cao**) | `SP1, SP2` |
 
-> **Đối chiếu kết quả rà soát từ commit `[task03] 2c65975`:**
+> **Đối chiếu kết quả rà soát từ commit `[task03] 2c65975` (theo bản PERT ngày 09/12/2026):**
 > 1. Tại `02_bang_uoc_luong_pert_wbs.md`: Đã kiểm tra và thống nhất định mức PERT cho các gói thiết kế & lập trình lõi (`1.4`, `2.3`, `2.4`, `3.1`, `3.2`, `3.3`, `4.1`); giảm thiểu rủi ro của `3.2` (`#13`, `12.00h`, `\sigma = 1.33h`) và `4.1` (`#16`, `8.00h`) bằng việc tách phần Engine gợi ý & script CSDL sang Tech Lead đồng thực hiện và tái sử dụng bộ luật đã chốt ở `2.4` (`#10`).
 > 2. Tại `03_danh_gia_va_can_bang_nguon_luc.md`: Áp dụng *Resource Smoothing* xử lý triệt để các đỉnh quá tải cục bộ ban đầu của Tech Lead ở Tuần 2 (`13.00h` -> `9.00h`) và Tuần 3 (`10.00h` -> `9.00h`), đảm bảo `100%` các tuần giữ mức `<= 9.00 giờ/tuần`.
 
@@ -63,7 +63,7 @@ Theo phương án *Resource Smoothing* tại `03_danh_gia_va_can_bang_nguon_luc.
 | **Tổng** | **45.00h** | **31.00h** | **31.00h** | **100% tuần `<= 9.00h`, tổng `Utilization = 68.89%` (Optimal).** | **Optimal** |
 
 ### 3.2. Kiểm soát rủi ro PERT cao & Điểm nghẽn đơn điểm (`SPOF-01`, `SPOF-02`)
-1. **Giảm thiểu rủi ro gói PERT cao `#13` (`\sigma = 1.33h`) và vòng lặp `#16`:** Tách phần Engine gợi ý & script CSDL cho Tech Lead trực tiếp cài đặt và tái sử dụng bộ luật đã chuẩn hoá ở `#10` (`2.4`) để tránh viết lại logic trong Tuần 3–4 (đúng theo xác nhận tại commit `2c65975`).
+1. **Giảm thiểu rủi ro gói PERT cao `#13` (`\sigma = 2.33h`) và vòng lặp `#16`:** Tách phần Engine gợi ý & script CSDL cho Tech Lead trực tiếp cài đặt và tái sử dụng bộ luật đã chuẩn hoá ở `#10` (`2.4`) để tránh viết lại logic trong Tuần 3–4 (đúng theo xác nhận tại commit `2c65975`).
 2. **Xử lý `SPOF-02` (Tech Lead giữ thuật toán gợi ý, `K4 = 4`):** Thực hiện *Pair Work* trực tiếp với Dev (`HuyHoang5906`, `K4 = 3`) ngay từ bước ghép API `#13`, kèm docstring/comment giải thích rõ công thức scoring và trọng số trong mã Python để Dev có thể tự tinh chỉnh khi Tech Lead bận đột xuất.
 3. **Đảm bảo vai trò Backup cho `SPOF-01` (Frontend Next.js, `K6 = 3`):** Theo dõi cấu trúc component Tailwind CSS của Dev từ Tuần 2–3 trên nhánh `nhom07-66httt1` để sẵn sàng hỗ trợ tiếp quản giao diện `#14` khi cần thiết.
 

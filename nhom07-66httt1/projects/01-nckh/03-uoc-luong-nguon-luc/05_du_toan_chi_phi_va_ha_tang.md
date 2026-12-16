@@ -3,13 +3,13 @@
 > **Nhóm:** `nhom07-66httt1` · **Học phần:** Quản Lý Dự Án Công Nghệ Thông Tin · **Nhiệm vụ:** Task 03 – Ước lượng và Đánh giá nguồn lực  
 > **Đề tài NCKH:** Nghiên cứu hệ thống gợi ý trang phục cá nhân nhằm tối ưu hoá thời gian lựa chọn của người dùng (*SmartOutfit*)  
 > **Người phụ trách tệp:** Vũ Huy Hoàng (Thành viên / Dev – `HuyHoang5906`, STT 4) · **Phiên bản:** 2.0 · **Ngày:** 10/12/2026  
-> **Tài liệu liên kết:** `01_co_cau_va_nang_luc_nguon_luc.md`, `02_bang_uoc_luong_pert_wbs.md` (Mục 4), `03_danh_gia_va_can_bang_nguon_luc.md`, `04_checklist_kiem_tra_uoc_luong.md`, `02-anh-xa-nhiem-vu/01_anh_xa_nhiem_vu_va_github_projects.md` ([Project #8](https://github.com/users/iam-mia/projects/8)).
+> **Tài liệu liên kết:** `01_co_cau_va_nang_luc_nguon_luc.md`, `02_bang_uoc_luong_pert_wbs.md` (Mục 6), `03_danh_gia_va_can_bang_nguon_luc.md`, `04_checklist_kiem_tra_uoc_luong.md`, `02-anh-xa-nhiem-vu/01_anh_xa_nhiem_vu_va_github_projects.md` ([Project #8](https://github.com/users/iam-mia/projects/8)).
 
 ---
 
 ## 1. Mục Đích Tài Liệu
 
-Thực hiện theo phân công của **Task 03**, tài liệu này do thành viên **Vũ Huy Hoàng (Dev – `HuyHoang5906`)** phụ trách nhằm cụ thể hoá ước lượng cho **03 nhóm nguồn lực phi nhân sự** (Hạ tầng/Thiết bị, Phần mềm/API/CSDL mẫu `>= 50` món, Dự toán chi phí quy đổi), trình bày **phương án miễn phí `0 VNĐ`** và ghi nhận phần **tự rà soát ước lượng PERT & xác nhận phân công của vai trò Dev** (đáp ứng tiêu chí `C14`), đồng bộ 100% với bộ tài liệu `01`–`04`, `02_bang_uoc_luong_pert_wbs.md` (Mục 4) và GitHub Project #8.
+Thực hiện theo phân công của **Task 03**, tài liệu này do thành viên **Vũ Huy Hoàng (Dev – `HuyHoang5906`)** phụ trách nhằm cụ thể hoá ước lượng cho **03 nhóm nguồn lực phi nhân sự** (Hạ tầng/Thiết bị, Phần mềm/API/CSDL mẫu `>= 50` món, Dự toán chi phí quy đổi), trình bày **phương án miễn phí `0 VNĐ`** và ghi nhận phần **tự rà soát ước lượng PERT & xác nhận phân công của vai trò Dev** (đáp ứng tiêu chí `C14`), đồng bộ 100% với bộ tài liệu `01`–`04`, `02_bang_uoc_luong_pert_wbs.md` (Mục 6) và GitHub Project #8.
 
 ---
 
@@ -63,7 +63,7 @@ Thực hiện theo phân công của **Task 03**, tài liệu này do thành vi�
 
 ## 4. Nhóm 3 – Dự Toán Chi Phí Quy Đổi Và Ngân Sách Thực Chi (`RBS 4.0`)
 
-Theo ràng buộc `C4` trong `02_tuyen_bo_pham_vi.md`, dự án có **ngân sách tiền mặt thực chi = 0 VNĐ**. Bảng dưới đây mô phỏng dự toán chi phí quy đổi giả định khớp 100% với đơn giá trong `02_bang_uoc_luong_pert_wbs.md` (Mục 4.2) và bảng phân bổ giờ công đã làm phẳng đỉnh tuần trong `03_danh_gia_va_can_bang_nguon_luc.md` (Mục 4.2):
+Theo ràng buộc `C4` trong `02_tuyen_bo_pham_vi.md`, dự án có **ngân sách tiền mặt thực chi = 0 VNĐ**. Bảng dưới đây mô phỏng dự toán chi phí quy đổi giả định khớp 100% với đơn giá trong `02_bang_uoc_luong_pert_wbs.md` (Mục 6.2) và bảng phân bổ giờ công đã làm phẳng đỉnh tuần trong `03_danh_gia_va_can_bang_nguon_luc.md` (Mục 4.2):
 
 ### 4.1. Dự toán chi phí quy đổi theo 05 tuần thực hiện (Đã Resource Smoothing)
 
@@ -109,8 +109,8 @@ Theo ràng buộc `C4` trong `02_tuyen_bo_pham_vi.md`, dự án có **ngân sác
 | :-: | :-: | :--- | :-: | :---: | :---: | :--- | :--- |
 | **1.3** | `#3` | Lập Tuyên bố phạm vi, Deliverables, In/Out-of-Scope & tiêu chí nghiệm thu (`02`) | 1 | `2026-12-05` – `2026-12-11` | **5.00h** / 5.00h | Tuần 1: `5.00h` | **Done (`Closed`)** – Commit `29065fa` (`55.56%` quỹ Tuần 1). |
 | **3.1** | `#12` | Chuẩn hoá ảnh tủ đồ mẫu (`>= 50` món) & kiểm thử nạp seed *(cùng TL 4h, BA 2h)* | 3 | `2026-12-19` – `2026-12-25` | **2.00h** / 8.00h | Tuần 2: `2.00h` *(làm sớm)* | **Todo** – Tận dụng quỹ trống Tuần 2 để chuẩn hoá ảnh trước khi code API. |
-| **3.2** | `#13` | Lập trình Backend FastAPI: API hồ sơ, CRUD tủ đồ & upload ảnh cục bộ *(cùng TL 6h Engine gợi ý)* | 3 | `2026-12-19` – `2026-12-25` | **6.00h** / 12.00h | Tuần 2: `2.00h` + Tuần 3: `4.00h` | **Todo** – Gói rủi ro cao (`\sigma = 1.33h`); *Pair Work* trực tiếp với TL (`SPOF-02`). |
-| **3.3** | `#14` | Lập trình Frontend Next.js + Tailwind CSS responsive các luồng lõi | 3 | `2026-12-19` – `2026-12-25` | **12.00h** / 12.00h | Tuần 2: `5.00h` + Tuần 3: `5.00h` + Tuần 4: `2.00h` | **Todo** – Gói rủi ro cao (`\sigma = 1.00h`); dựng khung UI sớm ở Tuần 2, TL làm Backup (`SPOF-01`). |
+| **3.2** | `#13` | Lập trình Backend FastAPI: API hồ sơ, CRUD tủ đồ & upload ảnh cục bộ *(cùng TL 6h Engine gợi ý)* | 3 | `2026-12-19` – `2026-12-25` | **6.00h** / 12.00h | Tuần 2: `2.00h` + Tuần 3: `4.00h` | **Todo** – Gói rủi ro rất cao (`\sigma = 2.33h`); *Pair Work* trực tiếp với TL (`SPOF-02`). |
+| **3.3** | `#14` | Lập trình Frontend Next.js + Tailwind CSS responsive các luồng lõi | 3 | `2026-12-19` – `2026-12-25` | **12.00h** / 12.00h | Tuần 2: `5.00h` + Tuần 3: `5.00h` + Tuần 4: `2.00h` | **Todo** – Gói rủi ro rất cao (`\sigma = 2.00h`); dựng khung UI sớm ở Tuần 2, TL làm Backup (`SPOF-01`). |
 | **4.1** | `#16` | Hoàn thiện UI & API phản hồi Thích/Không thích, cá nhân hoá & lịch sử mặc *(cùng TL 2h)* | 4 | `2026-12-26` – `2027-01-01` | **6.00h** / 8.00h | Tuần 4: `6.00h` | **Todo** – Kết hợp cùng `2.00h` tinh chỉnh UI của `3.3` và `1.00h` khởi đầu `4.3` = `9.00h` Tuần 4. |
 | **4.3** | `#18` | Khắc phục lỗi (Bug fixing) từ Test Report & hoàn thiện `README.md`, `.env.example` | 4 | `2026-12-26` – `2027-01-01` | **5.00h** / 5.00h | Tuần 4: `1.00h` + Tuần 5: `4.00h` | **Todo** – Sửa lỗi trước thực nghiệm & chốt hướng dẫn chạy sạch Tuần 5 (`44.44%` quỹ Tuần 5). |
 | **TỔNG** | **6 Issues** | **Toàn bộ phần việc Dev (5 tuần)** | **1–5** | `2026-12-05` – `2027-01-08` | **36.00h** | **T1: 5.00h · T2: 9.00h · T3: 9.00h · T4: 9.00h · T5: 4.00h** | **`Utilization = 80.00%` (Optimal) – 100% tuần `<= 9.00h`.** |
