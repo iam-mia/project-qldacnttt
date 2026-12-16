@@ -9,7 +9,7 @@
 
 ## 1. Phương Pháp Và Công Thức Ước Lượng (Bottom-Up + PERT 3 Điểm)
 
-- **Phạm vi ước lượng:** 100% các gói công việc **WBS Cấp 3** (`1.1` – `5.3`, tổng cộng **22 gói công việc**), đã bao gồm các công việc ẩn: họp nhóm & rà soát tiến độ (`1.1`, `2.1`, `3.4`, `5.3`), thu thập/làm sạch dữ liệu mẫu & thực nghiệm (`3.1`, `4.4`), tích hợp hệ thống (`3.4`), kiểm thử (`2.5`, `3.4`, `4.2`), sửa lỗi (`4.3`), viết báo cáo NCKH và chuẩn bị slide bảo vệ (`5.2`).
+- **Phạm vi ước lượng:** 100% các gói công việc **WBS Cấp 3** (`1.1` – `5.3`, tổng cộng **22 gói công việc**), đã bao gồm đầy đủ 6 nhóm công việc ẩn: họp định kỳ & họp xử lý rủi ro (`1.1`, `2.1`, `3.4`, `4.3`, `5.3`), thu thập/làm sạch/gán nhãn dữ liệu (`3.1`, `4.4`), tích hợp các thành phần (`3.2`, `3.4`), kiểm thử, sửa lỗi & chỉnh sửa tài liệu (`2.5`, `3.4`, `4.2`, `4.3`, `5.3`), viết báo cáo NCKH (`5.1`, `5.2`) và chuẩn bị slide, kịch bản bảo vệ (`5.2`).
 - **Đơn vị đo thống nhất:** Giờ công (`person-hours`).
 - **Công thức PERT 3 điểm** *(với ràng buộc `O <= M <= P`)*:
   $$E = \frac{O + 4M + P}{6} \qquad \sigma = \frac{P - O}{6}$$
@@ -30,22 +30,22 @@
 | **1.4** | Phân rã cấu trúc công việc WBS 3 cấp & Từ điển WBS (`03`) | 1 | TL | 3 | 4 | 5 | **4.00** | 0.33 | Thấp | Cây WBS 3 cấp (5 giai đoạn, 22 gói Cấp 3) và bảng Từ điển WBS 22 dòng. |
 | **1.5** | Xây dựng Ma trận RACI & tổng hợp kiểm soát phạm vi (`04`) | 1 | QA | 3 | 4 | 5 | **4.00** | 0.33 | Thấp | Ma trận RACI 22 gói × 5 thành viên + tóm tắt cơ chế kiểm soát phạm vi 5 bước. |
 | **1.6** | Thiết lập quy trình kiểm soát thay đổi phạm vi & Change Log (`05`) | 1 | PM | 2 | 3 | 4 | **3.00** | 0.33 | Thấp | Quy trình CR 5 bước, ma trận 3 cấp phê duyệt, biểu mẫu CR và ghi nhận `CR-01`. |
-| **2.1** | Lập kế hoạch tiến độ 05 tuần (Gantt), nhân lực & Sổ đăng ký rủi ro | 2 | PM | 5 | 6 | 7 | **6.00** | 0.33 | Thấp | Biểu đồ Gantt 22 gói trên Excel/Sheets + Risk Register (>= 8 rủi ro) + họp tuần 2 (1h). |
+| **2.1** | Lập kế hoạch tiến độ 05 tuần (Gantt), nhân lực & Sổ đăng ký rủi ro | 2 | PM | 5 | 6 | 7 | **6.00** | 0.33 | Thấp | Biểu đồ Gantt 22 gói trên Excel/Sheets + Risk Register (>= 8 rủi ro) + họp định kỳ tuần 2 & xử lý rủi ro (1h). |
 | **2.2** | Đặc tả yêu cầu nghiệp vụ chi tiết & thiết kế bảng khảo sát người dùng | 2 | BA | 4 | 6 | 8 | **6.00** | 0.67 | Trung bình | Đặc tả 5 luồng nghiệp vụ chính + bộ câu hỏi khảo sát baseline (10–12 câu trên Google Forms). |
 | **2.3** | Thiết kế kiến trúc hệ thống, lược đồ CSDL (ERD – SQLite/PostgreSQL) & API | 2 | TL | 4 | 6 | 8 | **6.00** | 0.67 | Trung bình | Sơ đồ kiến trúc 3 lớp, ERD 5 bảng (`Users`, `ClothingItems`, `Outfits`, `WearHistory`, `Feedbacks`) & ~10 API endpoints. |
 | **2.4** | Đặc tả bộ luật phối đồ (Rule-based) & cơ chế chấm điểm cá nhân hoá | 2 | TL | 5 | 7 | 9 | **7.00** | 0.67 | Trung bình | Bộ luật cứng (thời tiết, dịp mặc, loại đồ) + luật mềm (màu sắc, sở thích) + công thức scoring chống lặp. |
 | **2.5** | Thiết kế kế hoạch kiểm thử & bộ kịch bản kiểm thử chuẩn (Test Cases) | 2 | QA | 4 | 6 | 8 | **6.00** | 0.67 | Trung bình | Test Plan + >= 15 kịch bản chuẩn cho thuật toán gợi ý + >= 15 test cases luồng web. |
-| **3.1** | Khởi tạo script CSDL & bộ dữ liệu tủ đồ mẫu (`>= 50` món đồ, `>= 02` hồ sơ) | 3 | Dev | 6 | 8 | 10 | **8.00** | 0.67 | Trung bình | Script migration SQLite/PostgreSQL + thu thập, chuẩn hoá ảnh & gán >= 5 thuộc tính cho >= 50 món đồ. |
+| **3.1** | Khởi tạo script CSDL & bộ dữ liệu tủ đồ mẫu (`>= 50` món đồ, `>= 02` hồ sơ) | 3 | Dev | 6 | 8 | 10 | **8.00** | 0.67 | Trung bình | Script migration SQLite/PostgreSQL + thu thập, làm sạch/chuẩn hoá ảnh & gán nhãn `>= 5` thuộc tính cho `>= 50` món đồ. |
 | **3.2** | Lập trình Backend API (Python FastAPI) & tích hợp module gợi ý trang phục | 3 | Dev | 8 | 12 | 16 | **12.00** | **1.33** | **Cao** | ~10 REST endpoints FastAPI + upload ảnh cục bộ + cài đặt Engine gợi ý Rule-based & Scoring. |
 | **3.3** | Lập trình Frontend Web responsive (React/Next.js + Tailwind CSS) các luồng lõi | 3 | Dev | 9 | 12 | 15 | **12.00** | **1.00** | **Cao** | 4–5 màn hình chính (Hồ sơ, Tủ đồ CRUD/lọc, Gợi ý theo bối cảnh, Chi tiết bộ phối) responsive PC/mobile. |
 | **3.4** | Kiểm thử tích hợp bản lõi Tuần 3 & rà soát tiến độ đường cơ sở | 3 | QA | 4 | 5 | 6 | **5.00** | 0.33 | Thấp | Kiểm thử End-to-End Frontend ↔ FastAPI (3h) + họp rà soát mốc Tuần 3 cùng PM (2h). |
 | **4.1** | Hoàn thiện luồng phản hồi Thích/Không thích, cá nhân hoá & lịch sử mặc | 4 | Dev | 6 | 8 | 10 | **8.00** | 0.67 | Trung bình | Giao diện + API ghi nhận phản hồi, nút "Chọn mặc hôm nay", trang lịch sử mặc & cập nhật trọng số gợi ý. |
 | **4.2** | Kiểm thử toàn diện chức năng, hiệu năng (`<= 3s`) & lập Test Report | 4 | QA | 6 | 8 | 10 | **8.00** | 0.67 | Trung bình | Chạy >= 30 test cases (5 luồng web + 15 kịch bản gợi ý), đo thời gian phản hồi API & tổng hợp Test Report. |
-| **4.3** | Khắc phục lỗi (Bug fixing) & hoàn thiện hướng dẫn chạy cục bộ (`README`, `.env.example`) | 4 | Dev | 3 | 5 | 7 | **5.00** | 0.67 | Trung bình | Sửa lỗi phát hiện từ Test Report `4.2` (0 lỗi Blocker/Critical) + viết hướng dẫn cài đặt & test chạy sạch. |
+| **4.3** | Khắc phục lỗi (Bug fixing) & hoàn thiện hướng dẫn chạy cục bộ (`README`, `.env.example`) | 4 | Dev | 3 | 5 | 7 | **5.00** | 0.67 | Trung bình | Sửa lỗi phát hiện từ Test Report `4.2` (0 lỗi Blocker/Critical), chỉnh sửa tài liệu kỹ thuật/README + họp định kỳ & xử lý rủi ro Tuần 4. |
 | **4.4** | Triển khai thực nghiệm trên `>= 10` người dùng thử & thu thập dữ liệu đo lường | 4 | BA | 6 | 8 | 10 | **8.00** | 0.67 | Trung bình | Hướng dẫn >= 10 người dùng thử nghiệm trên prototype, ghi nhận thời gian chọn đồ & phản hồi thực tế. |
 | **5.1** | Phân tích số liệu thực nghiệm (`MT3`, `MT4`, `MT5`) & hoàn thiện báo cáo thử nghiệm | 5 | BA | 6 | 8 | 10 | **8.00** | 0.67 | Trung bình | Tổng hợp thống kê trước–sau (`MT3`, `MT4`, `MT5`), vẽ biểu đồ so sánh & viết phần đánh giá hạn chế (`SP4`). |
-| **5.2** | Biên soạn báo cáo tổng kết NCKH (`baocao_doan.pdf`) & Slide thuyết trình | 5 | PM | 10 | 12 | 14 | **12.00** | 0.67 | Trung bình | Tổng hợp báo cáo đồ án NCKH (~35–45 trang xuất PDF) + thiết kế bộ Slide thuyết trình (~15–18 slide) + diễn tập. |
-| **5.3** | Rà soát chuẩn Git/GitHub, kiểm tra chéo hồ sơ QLDA & bàn giao nghiệm thu | 5 | PM | 8 | 10 | 12 | **10.00** | 0.67 | Trung bình | Kiểm tra chéo 100% Checklist mục 8 `README.md`, đối chiếu hồ sơ QLDA, họp tổng kết & mở Pull Request nộp bài. |
+| **5.2** | Biên soạn báo cáo tổng kết NCKH (`baocao_doan.pdf`) & Slide thuyết trình | 5 | PM | 10 | 12 | 14 | **12.00** | 0.67 | Trung bình | Tổng hợp báo cáo đồ án NCKH (~35–45 trang xuất PDF) + thiết kế bộ Slide (~15–18 slide), kịch bản bảo vệ (demo + Q&A) & diễn tập. |
+| **5.3** | Rà soát chuẩn Git/GitHub, kiểm tra chéo hồ sơ QLDA & bàn giao nghiệm thu | 5 | PM | 8 | 10 | 12 | **10.00** | 0.67 | Trung bình | Kiểm tra chéo 100% Checklist mục 8 `README.md`, chỉnh sửa hoàn thiện hồ sơ QLDA, họp tổng kết & mở Pull Request nộp bài. |
 
 ---
 
