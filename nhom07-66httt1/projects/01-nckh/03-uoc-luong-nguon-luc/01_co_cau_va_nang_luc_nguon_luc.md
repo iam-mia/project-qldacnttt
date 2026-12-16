@@ -3,16 +3,16 @@
 > **Nhóm:** `nhom07-66httt1` · **Học phần:** Quản Lý Dự Án Công Nghệ Thông Tin · **Nhiệm vụ:** Task 03 – Ước lượng và Đánh giá nguồn lực  
 > **Đề tài NCKH:** Nghiên cứu hệ thống gợi ý trang phục cá nhân nhằm tối ưu hoá thời gian lựa chọn của người dùng (*SmartOutfit*)  
 > **Người phụ trách tệp:** Phùng Minh Anh (Nhóm trưởng / PM – STT 1) · **Phiên bản:** 1.0 · **Ngày:** 09/12/2026  
-> **Đường cơ sở tham chiếu:** `03_wbs_phan_ra_cong_viec.md` (05 tuần, 22 gói công việc WBS Cấp 3), `02_tuyen_bo_pham_vi.md` (Prototype Web: Next.js + Tailwind CSS, Python FastAPI, SQLite/PostgreSQL 15).
+> **Đường cơ sở tham chiếu:** `03_wbs_phan_ra_cong_viec.md` (08 tuần, 22 gói công việc WBS Cấp 3), `02_tuyen_bo_pham_vi.md` (Prototype Web: Next.js + Tailwind CSS, Python FastAPI, SQLite/PostgreSQL 15).
 
 ---
 
 ## 1. Cấu Trúc Phân Rã Nguồn Lực (RBS – Resource Breakdown Structure)
 
-Toàn bộ nguồn lực phục vụ đề tài NCKH **SmartOutfit** trong khung **05 tuần** được phân rã thành **04 nhóm nguồn lực** theo chuẩn RBS:
+Toàn bộ nguồn lực phục vụ đề tài NCKH **SmartOutfit** trong khung **08 tuần** được phân rã thành **04 nhóm nguồn lực** theo chuẩn RBS:
 
 ```text
-0.0 Nguồn lực Dự án SmartOutfit (05 tuần)
+0.0 Nguồn lực Dự án SmartOutfit (08 tuần)
 ├── 1.0 Nhân lực (Human Resources)
 │   ├── 1.1 Quản lý dự án (PM) – Phùng Minh Anh
 │   ├── 1.2 Phân tích nghiệp vụ & Khảo sát (BA) – Vũ Tuấn Khanh
@@ -39,22 +39,22 @@ Toàn bộ nguồn lực phục vụ đề tài NCKH **SmartOutfit** trong khung
 ## 2. Quỹ Thời Gian Khả Dụng Thực Tế Của Nhân Lực (Available Hours)
 
 ### 2.1. Công thức và giả định tính toán
-- **Thời gian thực hiện dự án:** `05 tuần` liên tục (từ Tuần 1 đến Tuần 5).
+- **Thời gian thực hiện dự án:** `08 tuần` liên tục (từ Tuần 1 đến Tuần 5).
 - **Quỹ giờ rảnh thực tế mỗi tuần:** Đã trừ lịch học chính khoá trên lớp, lịch bài tập các môn khác và lịch sinh hoạt cá nhân.
 - **Hệ số hiệu suất thực tế (`Focus Factor`):** Áp dụng `0.75` (tức 75% thời gian ngồi làm việc thực sự tạo ra đầu ra, 25% còn lại cho chuyển ngữ cảnh, trao đổi vặt và nghỉ ngắn).
 - **Công thức:**
   $$\text{Available Hours} = (\text{Số tuần}) \times (\text{Giờ rảnh/tuần}) \times 0.75$$
 
-### 2.2. Bảng quỹ giờ khả dụng từng thành viên (Toàn dự án 5 tuần & theo từng tuần)
+### 2.2. Bảng quỹ giờ khả dụng từng thành viên (Toàn dự án 8 tuần & theo từng tuần)
 
-| STT | Họ và Tên | Vai trò chính | Giờ rảnh/tuần (đã trừ lịch học) | Tổng giờ thô (5 tuần) | Focus Factor | **Quỹ giờ khả dụng / tuần** | **Tổng Available Hours (5 tuần)** |
+| STT | Họ và Tên | Vai trò chính | Giờ rảnh/tuần (đã trừ lịch học) | Tổng giờ thô (8 tuần) | Focus Factor | **Quỹ giờ khả dụng / tuần** | **Tổng Available Hours (8 tuần)** |
 | :-: | :--- | :--- | :-: | :-: | :-: | :-: | :-: |
-| 1 | Phùng Minh Anh | PM | 12.0 giờ | 60.0 giờ | 0.75 | 9.00 giờ | **45.00 giờ** |
-| 2 | Vũ Tuấn Khanh | BA | 11.0 giờ | 55.0 giờ | 0.75 | 8.25 giờ | **41.25 giờ** |
-| 3 | Đặng Xuân Minh | Tech Lead | 12.0 giờ | 60.0 giờ | 0.75 | 9.00 giờ | **45.00 giờ** |
-| 4 | Vũ Huy Hoàng | Dev | 12.0 giờ | 60.0 giờ | 0.75 | 9.00 giờ | **45.00 giờ** |
-| 5 | Trần Thị Anh Thư | QA | 10.0 giờ | 50.0 giờ | 0.75 | 7.50 giờ | **37.50 giờ** |
-| | **Tổng toàn nhóm** | **5 thành viên** | **57.0 giờ/tuần** | **285.0 giờ** | **0.75** | **42.75 giờ/tuần** | **213.75 giờ** |
+| 1 | Phùng Minh Anh | PM | 12.0 giờ | 96.0 giờ | 0.75 | 9.00 giờ | **72.00 giờ** |
+| 2 | Vũ Tuấn Khanh | BA | 11.0 giờ | 88.0 giờ | 0.75 | 8.25 giờ | **66.00 giờ** |
+| 3 | Đặng Xuân Minh | Tech Lead | 12.0 giờ | 96.0 giờ | 0.75 | 9.00 giờ | **72.00 giờ** |
+| 4 | Vũ Huy Hoàng | Dev | 12.0 giờ | 96.0 giờ | 0.75 | 9.00 giờ | **72.00 giờ** |
+| 5 | Trần Thị Anh Thư | QA | 10.0 giờ | 80.0 giờ | 0.75 | 7.50 giờ | **60.00 giờ** |
+| | **Tổng toàn nhóm** | **5 thành viên** | **57.0 giờ/tuần** | **456.0 giờ** | **0.75** | **42.75 giờ/tuần** | **342.00 giờ** |
 
 ---
 
@@ -93,3 +93,4 @@ Toàn bộ nguồn lực phục vụ đề tài NCKH **SmartOutfit** trong khung
 | **Software** | Công cụ thiết kế & QLDA | Draw.io (ERD/WBS), Markdown, Excel / Google Sheets, PowerPoint | Sẵn sàng 100% |
 | **Data & API** | Dữ liệu tủ đồ mẫu & Thời tiết | Tự biên soạn `>= 50` món đồ mẫu (`seed data`); bối cảnh thời tiết chọn/giả lập ổn định (hoặc OpenWeatherMap Free Tier) | Cần xây dựng ở Tuần 2–3 |
 | **Budget** | Ngân sách tiền mặt | **0 VNĐ** (không dùng Cloud/API trả phí; demo cục bộ trên `localhost`) | Phù hợp sinh viên |
+

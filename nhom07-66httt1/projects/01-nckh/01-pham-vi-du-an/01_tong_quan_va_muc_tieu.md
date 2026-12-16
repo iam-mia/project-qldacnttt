@@ -54,12 +54,12 @@ Nghiên cứu và xây dựng mẫu thử hệ thống gợi ý trang phục cá
 
 | Mã | Mục tiêu | S – Cụ thể | M – Đo lường | A – Khả thi | R – Liên quan | T – Thời hạn |
 | :-: | :--- | :--- | :--- | :--- | :--- | :-: |
-| MT1 | Số hoá tủ đồ | Người dùng thêm/sửa/xoá món đồ kèm ảnh và thuộc tính (loại, màu, chất liệu, mùa, mức độ trang trọng) | Một người dùng nhập được ≥ 20 món đồ; thao tác thêm 1 món ≤ 1 phút | Dùng form và chụp ảnh, không cần nhận diện tự động | Là dữ liệu đầu vào bắt buộc cho gợi ý | Tuần 3 |
-| MT2 | Gợi ý theo thời tiết và dịp | Đề xuất bộ phối dựa trên điều kiện thời tiết/nhiệt độ và dịp sử dụng (bối cảnh thời tiết chọn/giả lập; sẵn sàng mở rộng API thời tiết miễn phí) | Mỗi yêu cầu trả về ≥ 3 bộ phối trong ≤ 3 giây | Luật phối đồ rule-based, không phụ thuộc API trả phí | Giải quyết trực tiếp vấn đề 1 và 2 | Tuần 4 |
-| MT3 | Rút ngắn thời gian lựa chọn | So sánh thời gian chọn đồ trước và sau khi dùng hệ thống | Giảm ≥ 30% thời gian chọn trung bình trên ≥ 10 người dùng thử | Thử nghiệm trong 1 tuần với bạn bè, sinh viên | Là mục tiêu chính của đề tài | Tuần 5 |
-| MT4 | Mức độ phù hợp của gợi ý | Người dùng đánh giá thích/không thích từng gợi ý | ≥ 70% gợi ý được đánh giá "phù hợp" | Có cơ chế phản hồi đơn giản trong ứng dụng | Đo chất lượng hệ thống gợi ý | Tuần 5 |
-| MT5 | Tận dụng tủ đồ | Hệ thống hạn chế gợi ý lặp lại món vừa mặc | ≥ 60% số món trong tủ đồ được gợi ý ít nhất 1 lần trong tuần thử nghiệm | Dùng lịch sử mặc để xoay vòng | Giải quyết vấn đề 3 | Tuần 5 |
-| MT6 | Hoàn thành hồ sơ quản lý dự án | Đủ tài liệu phạm vi, WBS, RACI, kế hoạch, rủi ro, báo cáo | 100% tài liệu nộp đúng hạn, đúng thư mục và nhánh nhóm | Phân công mỗi thành viên phụ trách tệp riêng | Yêu cầu của học phần | Tuần 5 |
+| MT1 | Số hoá tủ đồ | Người dùng thêm/sửa/xoá món đồ kèm ảnh và thuộc tính (loại, màu, chất liệu, mùa, mức độ trang trọng) | Một người dùng nhập được ≥ 20 món đồ; thao tác thêm 1 món ≤ 1 phút | Dùng form và chụp ảnh, không cần nhận diện tự động | Là dữ liệu đầu vào bắt buộc cho gợi ý | Tuần 7–8 |
+| MT2 | Gợi ý theo thời tiết và dịp | Đề xuất bộ phối dựa trên điều kiện thời tiết/nhiệt độ và dịp sử dụng (bối cảnh thời tiết chọn/giả lập; sẵn sàng mở rộng API thời tiết miễn phí) | Mỗi yêu cầu trả về ≥ 3 bộ phối trong ≤ 3 giây | Luật phối đồ rule-based, không phụ thuộc API trả phí | Giải quyết trực tiếp vấn đề 1 và 2 | Tuần 6 |
+| MT3 | Rút ngắn thời gian lựa chọn | So sánh thời gian chọn đồ trước và sau khi dùng hệ thống | Giảm ≥ 30% thời gian chọn trung bình trên ≥ 10 người dùng thử | Thử nghiệm trong 1 tuần với bạn bè, sinh viên | Là mục tiêu chính của đề tài | Tuần 7–8 |
+| MT4 | Mức độ phù hợp của gợi ý | Người dùng đánh giá thích/không thích từng gợi ý | ≥ 70% gợi ý được đánh giá "phù hợp" | Có cơ chế phản hồi đơn giản trong ứng dụng | Đo chất lượng hệ thống gợi ý | Tuần 7–8 |
+| MT5 | Tận dụng tủ đồ | Hệ thống hạn chế gợi ý lặp lại món vừa mặc | ≥ 60% số món trong tủ đồ được gợi ý ít nhất 1 lần trong tuần thử nghiệm | Dùng lịch sử mặc để xoay vòng | Giải quyết vấn đề 3 | Tuần 7–8 |
+| MT6 | Hoàn thành hồ sơ quản lý dự án | Đủ tài liệu phạm vi, WBS, RACI, kế hoạch, rủi ro, báo cáo | 100% tài liệu nộp đúng hạn, đúng thư mục và nhánh nhóm | Phân công mỗi thành viên phụ trách tệp riêng | Yêu cầu của học phần | Tuần 7–8 |
 
 ---
 

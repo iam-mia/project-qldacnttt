@@ -23,10 +23,10 @@
 | STT | Tên Milestone | Giai đoạn tương ứng | Hạn hoàn thành (Due Date) | Các Issue thuộc Milestone |
 | :-: | :--- | :--- | :-: | :-: |
 | 1 | `Tuần 1 - Khởi tạo & xác định phạm vi` | `1.0` – Khởi tạo & Xác định phạm vi | `2026-12-11` | `#1` – `#6` |
-| 2 | `Tuần 2 - Lập kế hoạch & thiết kế hệ thống` | `2.0` – Lập kế hoạch & Thiết kế | `2026-12-18` | `#7` – `#11` |
-| 3 | `Tuần 3 - Prototype Web lõi & CSDL mẫu` | `3.0` – Xây dựng Prototype Web lõi | `2026-12-25` | `#12` – `#15` |
-| 4 | `Tuần 4 - Hoàn thiện, kiểm thử & thực nghiệm` | `4.0` – Hoàn thiện, QA & Thực nghiệm | `2027-01-01` | `#16` – `#19` |
-| 5 | `Tuần 5 - Tổng kết & nghiệm thu` | `5.0` – Tổng kết & Nghiệm thu | `2027-01-31` | `#20` – `#22` |
+| 2 | `Tuần 2–3 - Lập kế hoạch & thiết kế hệ thống` | `2.0` – Lập kế hoạch & Thiết kế | `2026-12-25` | `#7` – `#11` |
+| 3 | `Tuần 4–5 - Prototype Web lõi & CSDL mẫu` | `3.0` – Xây dựng Prototype Web lõi | `2027-01-08` | `#12` – `#15` |
+| 4 | `Tuần 6–7 - Hoàn thiện, kiểm thử & thực nghiệm` | `4.0` – Hoàn thiện, QA & Thực nghiệm | `2027-01-22` | `#16` – `#19` |
+| 5 | `Tuần 8 - Tổng kết & nghiệm thu` | `5.0` – Tổng kết & Nghiệm thu | `2027-01-29` | `#20` – `#22` |
 
 ---
 
