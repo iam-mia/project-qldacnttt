@@ -40,14 +40,14 @@ Toàn bộ nguồn lực phục vụ đề tài NCKH **SmartOutfit** trong khung
 
 ### 2.1. Công thức và giả định tính toán
 - **Thời gian thực hiện dự án:** `08 tuần` liên tục (từ Tuần 1 đến Tuần 5).
-- **Quỹ giờ rảnh thực tế mỗi tuần:** Đã trừ lịch học chính khoá trên lớp, lịch bài tập các môn khác và lịch sinh hoạt cá nhân.
+- **Quỹ giờ rảnh thực tế mỗi tuần:** Đã trừ lịch học chính khoá trên lớp, lịch thi giữa kỳ/cuối kỳ, lịch bài tập các môn khác và lịch sinh hoạt cá nhân.
 - **Hệ số hiệu suất thực tế (`Focus Factor`):** Áp dụng `0.75` (tức 75% thời gian ngồi làm việc thực sự tạo ra đầu ra, 25% còn lại cho chuyển ngữ cảnh, trao đổi vặt và nghỉ ngắn).
 - **Công thức:**
   $$\text{Available Hours} = (\text{Số tuần}) \times (\text{Giờ rảnh/tuần}) \times 0.75$$
 
 ### 2.2. Bảng quỹ giờ khả dụng từng thành viên (Toàn dự án 8 tuần & theo từng tuần)
 
-| STT | Họ và Tên | Vai trò chính | Giờ rảnh/tuần (đã trừ lịch học) | Tổng giờ thô (8 tuần) | Focus Factor | **Quỹ giờ khả dụng / tuần** | **Tổng Available Hours (8 tuần)** |
+| STT | Họ và Tên | Vai trò chính | Giờ rảnh/tuần (đã trừ lịch học, thi) | Tổng giờ thô (8 tuần) | Focus Factor | **Quỹ giờ khả dụng / tuần** | **Tổng Available Hours (8 tuần)** |
 | :-: | :--- | :--- | :-: | :-: | :-: | :-: | :-: |
 | 1 | Phùng Minh Anh | PM | 12.0 giờ | 96.0 giờ | 0.75 | 9.00 giờ | **72.00 giờ** |
 | 2 | Vũ Tuấn Khanh | BA | 11.0 giờ | 88.0 giờ | 0.75 | 8.25 giờ | **66.00 giờ** |
@@ -94,7 +94,7 @@ Toàn bộ nguồn lực phục vụ đề tài NCKH **SmartOutfit** trong khung
 
 | Loại nguồn lực | Chi tiết | Khả năng cung ứng | Giới hạn / Ràng buộc |
 | :--- | :--- | :--- | :--- |
-| **Máy tính / GPU** | 05 Laptop cá nhân (Core i5/Ryzen 5+, RAM 8–16 GB, SSD >= 256 GB) + 05 điện thoại | Có sẵn 100%, chạy mượt Next.js + FastAPI + SQLite cục bộ | Không có GPU rời chuyên dụng → không dùng Deep Learning/CV (thuộc Out-of-Scope). |
+| **Máy tính / GPU** | 05 Laptop cá nhân (CPU Core i5/Ryzen 5+, RAM 8–16 GB, SSD >= 256 GB, GPU tích hợp/onboard, không yêu cầu GPU/VRAM rời) + 05 điện thoại | Có sẵn 100%, chạy mượt Next.js + FastAPI + SQLite cục bộ | Không có GPU/VRAM rời chuyên dụng → không dùng Deep Learning/CV (thuộc Out-of-Scope). |
 | **Cloud / Hosting** | Chạy `localhost` khi demo & thực nghiệm; tùy chọn deploy miễn phí Vercel / Render | Miễn phí (0 VNĐ), đủ phục vụ demo và >= 10 người dùng thử | Render Free Tier tự ngủ đông sau 15 phút không truy cập; Vercel giới hạn 100 GB bandwidth/tháng. |
 | **API / Dữ liệu** | Bộ dữ liệu tự tạo `>= 50` món đồ + Thời tiết giả lập chuẩn hoá / OpenWeatherMap Free Tier | Có sẵn / tự biên soạn hợp pháp, không vướng bản quyền | OpenWeatherMap Free Tier giới hạn 60 calls/phút, 1.000.000 calls/tháng. |
 | **Phần mềm / Tooling** | VS Code, Git/GitHub, GitHub Projects, Draw.io, Google Forms, Node.js 18+, Python 3.10+ | Miễn phí / Tài khoản giáo dục | Không phát sinh chi phí bản quyền; giới hạn lưu trữ GitHub repo chuẩn. |

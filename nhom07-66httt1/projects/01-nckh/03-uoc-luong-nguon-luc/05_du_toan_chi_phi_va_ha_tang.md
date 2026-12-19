@@ -9,9 +9,9 @@
 
 | Nhóm | Hạng mục | Số lượng | Đơn vị | Chi phí / đơn vị | Tổng VNĐ (Thực chi) | Giới hạn miễn phí & Phương án thay thế |
 | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
-| **Compute** | 05 Laptop cá nhân (8–16 GB RAM) + 05 điện thoại | 5 | bộ | 0 (sẵn có) | **0 VNĐ** | Dùng Rule-based/Scoring nên không cần GPU Colab/VPS trả phí. |
+| **Compute** | 05 Laptop cá nhân (CPU Core i5/Ryzen 5+, RAM 8–16 GB, GPU tích hợp/onboard, không cần VRAM rời) + 05 điện thoại | 5 | bộ | 0 (sẵn có) | **0 VNĐ** | Dùng Rule-based/Scoring nên không cần GPU/VRAM rời hay Colab/VPS trả phí. |
 | **Data** | Bộ dữ liệu tủ đồ mẫu (`>= 50` món) + Khảo sát (`>= 10` người) | 100 | MB | 0 (tự tạo) | **0 VNĐ** | Dữ liệu tự chụp & ẩn danh hoàn toàn; dự phòng: mở rộng thêm mẫu từ nguồn CC0 nếu cần. |
-| **API** | OpenWeatherMap API (Free Tier) | 1.000 | call/tháng | 0 (Free Tier) | **0 VNĐ** | Giới hạn 60 calls/phút; **phương án thay thế:** bộ chọn/giả lập thời tiết cục bộ tích hợp sẵn trong Backend FastAPI. |
+| **API** | OpenWeatherMap API (Free Tier) | 1.000 | call/tháng | 0 (Free Tier) | **0 VNĐ** | Giới hạn `60 calls/phút`, `1.000.000 calls/tháng`; không dùng LLM API nên **0 token**; **phương án thay thế:** bộ chọn/giả lập thời tiết cục bộ tích hợp sẵn trong Backend FastAPI. |
 | **Tooling** | GitHub, GitHub Projects, Draw.io, VS Code, Next.js/FastAPI/SQLite | 2 | tháng | 0 (Open-source) | **0 VNĐ** | Chạy `localhost` khi demo/UAT; nếu cần public link dùng Vercel/Render Free Tier hoặc `localhost` trực tiếp. |
 | **Tổng thực chi** | **Toàn bộ hạ tầng, phần mềm, API, dữ liệu** | — | — | — | **0 VNĐ** | Đạt ràng buộc ngân sách `C4 = 0 VNĐ` tại `02_tuyen_bo_pham_vi.md`. |
 
