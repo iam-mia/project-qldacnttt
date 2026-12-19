@@ -38,7 +38,7 @@
 - [x] **C10.** Sau khi cân bằng tải, **không có thành viên nào bị quá tải (`Utilization > 100%`)** và chênh lệch `Utilization %` giữa thành viên cao nhất và thấp nhất ở mức hợp lý (`<= 20%`).
   - *Minh chứng:* `03_danh_gia_va_can_bang_nguon_luc.md` (Mục 2.1): xử lý quá tải Dev (`152.78% -> 83.33%`) và dư tải TL (`43.06% -> 84.72%`); cả 5 thành viên đạt mức Optimal (`77.78%–84.72%`), chênh lệch Max–Min chỉ `6.94%`.
 - [x] **C11.** Đã hoàn thành **Skill Matrix**, chỉ rõ các **Skill Gap** và **Single Point of Failure**, kèm phương án đào tạo/dự phòng cụ thể.
-  - *Minh chứng:* Skill Matrix & bảng Skill Gap + giờ đào tạo + cặp ghép Pair Work tại `01_co_cau_va_nang_luc_nguon_luc.md` (Mục 3 & 3.1).
+  - *Minh chứng:* Skill Matrix & bảng Skill Gap + giờ đào tạo + cặp ghép Pair Work tại `01_co_cau_va_nang_luc_nguon_luc.md` (Mục 3 & 3.1); phân tích Gap theo từng gói WBS, 3 SPOF và người dự phòng tại `07_phan_tich_skill_gap_va_spof.md` (dự thảo, chờ PM duyệt).
 - [x] **C12.** Đã đánh giá tính khả thi của dữ liệu, cấu hình phần cứng/Cloud và chi phí; có phương án dự phòng miễn phí/khả thi nếu vượt hạn mức.
   - *Minh chứng:* `03_danh_gia_va_can_bang_nguon_luc.md` (Mục 3 — trả lời đủ 5 câu hỏi khả thi) và `05_du_toan_chi_phi_va_ha_tang.md` (Mục 1).
 

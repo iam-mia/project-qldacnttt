@@ -62,11 +62,11 @@ Toàn bộ nguồn lực phục vụ đề tài NCKH **SmartOutfit** trong khung
 ## 3. Ma Trận Kỹ Năng (Skill Matrix – Thang 1 đến 5)
 
 **Quy ước chấm điểm (1–5):**
-- `1`: Mới biết khái niệm, cần hướng dẫn chi tiết.
-- `2`: Làm được tác vụ cơ bản khi có mẫu tham khảo.
-- `3`: Thành thạo mức trung bình, làm độc lập các tác vụ chuẩn.
-- `4`: Khá/giỏi, xử lý tốt vấn đề phát sinh và hỗ trợ được người khác.
-- `5`: Rất thành thạo, làm chủ công nghệ/nghiệp vụ.
+- `1`: Chưa biết hoặc cần hướng dẫn nhiều.
+- `2`: Hiểu cơ bản, chưa tự làm trọn vẹn.
+- `3`: Làm được công việc cơ bản độc lập.
+- `4`: Thành thạo, xử lý được vấn đề phức tạp.
+- `5`: Chuyên gia, có thể hỗ trợ người khác.
 
 | Kỹ năng cốt lõi của dự án SmartOutfit | Minh Anh (PM) | Tuấn Khanh (BA) | Xuân Minh (TL) | Huy Hoàng (Dev) | Anh Thư (QA) | Mức yêu cầu tối thiểu |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -83,11 +83,13 @@ Toàn bộ nguồn lực phục vụ đề tài NCKH **SmartOutfit** trong khung
 
 ### 3.1. Bảng phân tích Skill Gap, giờ đào tạo dự kiến & cặp ghép Pair Work
 
+*(Phân tích chi tiết theo từng gói WBS, danh sách SPOF, người dự phòng và PERT sau khi cộng giờ học: xem `07_phan_tich_skill_gap_va_spof.md`.)*
+
 | Kỹ năng / Gap | Gói WBS liên quan | Thành viên thiếu hụt / SPOF | Giờ đào tạo / Spike dự kiến | Cặp ghép Pair Work & Biện pháp khắc phục |
 | :--- | :---: | :--- | :---: | :--- |
-| **K3, K4** (ERD, API & Thuật toán gợi ý Python) | `2.3`, `2.4`, `3.2` | Dev đạt `3/5`; 3 thành viên khác `2/5` (SPOF ở Tech Lead `4/5`) | `3.00h` (đã tính trong `2.4` & `3.2`) | Ghép cặp **Tech Lead (`XuanMinh833`) + Dev (`HuyHoang5906`)** ngay từ `3.2` để Dev nắm trọn logic scoring. |
-| **K5, K6** (FastAPI + Next.js / Tailwind CSS) | `3.2`, `3.3`, `4.1` | Tech Lead `K6 = 3/5` (SPOF ở Dev `K6 = 4/5`) | `2.00h` (dựng khung component chuẩn) | Ghép cặp **Dev (`HuyHoang5906`) + Tech Lead (`XuanMinh833`)** chia đôi Backend và hỗ trợ Frontend `8h` ở `3.3`. |
-| **K2, K7** (Khảo sát, dữ liệu & Kiểm thử QA) | `3.1`, `4.2`, `4.4`, `5.1` | Cần đồng bộ giữa BA (`K7=3`) và QA (`K2=3`) | `1.50h` (hướng dẫn kịch bản đo baseline) | Ghép cặp **BA (`tuankhanh594`) + QA (`ahnhtu22`)** trong thu thập thực nghiệm (`4.4`) và phân tích (`5.1`). |
+| **K3, K4** (ERD, API & Thuật toán gợi ý Python) | `2.3`, `2.4`, `3.2` | Dev đạt `3/5`; 3 thành viên khác `2/5` (SPOF ở Tech Lead `4/5`) | `3.00h` (đề xuất cộng vào `M`, `P` của `3.2`) | Ghép cặp **Tech Lead (`XuanMinh833`) + Dev (`HuyHoang5906`)** ngay từ `3.2` để Dev nắm trọn logic scoring. |
+| **K5, K6** (FastAPI + Next.js / Tailwind CSS) | `3.2`, `3.3`, `4.1` | Tech Lead `K6 = 3/5` (SPOF ở Dev `K6 = 4/5`) | `2.00h` (dựng khung component chuẩn; đề xuất cộng vào `3.3`) | Ghép cặp **Dev (`HuyHoang5906`) + Tech Lead (`XuanMinh833`)** chia đôi Backend và hỗ trợ Frontend `8h` ở `3.3`. |
+| **K2, K7** (Khảo sát, dữ liệu & Kiểm thử QA) | `3.1`, `4.2`, `4.4`, `5.1` | Cần đồng bộ giữa BA (`K7=3`) và QA (`K2=3`) | `1.50h` (hướng dẫn kịch bản đo baseline; đề xuất cộng vào `4.4`) | Ghép cặp **BA (`tuankhanh594`) + QA (`ahnhtu22`)** trong thu thập thực nghiệm (`4.4`) và phân tích (`5.1`). |
 
 ---
 
