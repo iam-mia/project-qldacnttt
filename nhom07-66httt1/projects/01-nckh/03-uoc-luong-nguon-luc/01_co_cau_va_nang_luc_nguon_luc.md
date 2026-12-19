@@ -19,10 +19,11 @@ Toàn bộ nguồn lực phục vụ đề tài NCKH **SmartOutfit** trong khung
 │   ├── 1.3 Kiến trúc hệ thống & Thuật toán (Tech Lead) – Đặng Xuân Minh
 │   ├── 1.4 Phát triển Prototype Web (Dev Frontend/Backend) – Vũ Huy Hoàng
 │   └── 1.5 Đảm bảo chất lượng & Kiểm thử (QA) – Trần Thị Anh Thư
-├── 2.0 Hạ tầng tính toán & Thiết bị (Hardware / Compute)
+├── 2.0 Hạ tầng tính toán, Thiết bị & Lưu trữ (Hardware / Compute & Storage)
 │   ├── 2.1 Laptop cá nhân (05 máy phục vụ code, chạy localhost, soạn tài liệu)
-│   ├── 2.2 Môi trường chạy thử cục bộ (Localhost Node.js + FastAPI + SQLite)
-│   └── 2.3 Điện thoại cá nhân (kiểm thử giao diện Web responsive)
+│   ├── 2.2 Điện thoại cá nhân (05 thiết bị kiểm thử giao diện Web responsive)
+│   ├── 2.3 Cloud thử nghiệm (Colab/Kaggle/VPS: N/A do Rule-based; tùy chọn Vercel/Render Free Tier)
+│   └── 2.4 Hệ quản trị CSDL & lưu trữ (SQLite 3 / PostgreSQL 15; thư mục ảnh <= 100 MB; backup Google Drive)
 ├── 3.0 Phần mềm, Công cụ & Dữ liệu (Software, APIs & Data)
 │   ├── 3.1 Công cụ phát triển & quản lý (VS Code, Git/GitHub, GitHub Projects, Draw.io)
 │   ├── 3.2 Thư viện mã nguồn mở (React/Next.js, Tailwind CSS, Python FastAPI, SQLite)
@@ -30,8 +31,8 @@ Toàn bộ nguồn lực phục vụ đề tài NCKH **SmartOutfit** trong khung
 │   └── 3.4 Bộ dữ liệu NCKH (CSDL tủ đồ mẫu >= 50 món đồ + dữ liệu khảo sát >= 10 người dùng)
 └── 4.0 Ngân sách & Dự phòng (Budget & Contingency)
     ├── 4.1 Chi phí trực tiếp (0 VNĐ – tận dụng mã nguồn mở & thiết bị sẵn có)
-    ├── 4.2 Chi phí nhân công quy đổi giả định (phục vụ thực hành dự toán CNTT)
-    └── 4.3 Quỹ dự phòng rủi ro ước lượng (Contingency Reserve: 15% tổng nỗ lực)
+    ├── 4.2 Chi phí nhân công quy đổi giả định (21.980.000 VNĐ – thực hành dự toán CNTT)
+    └── 4.3 Quỹ dự phòng rủi ro (Contingency Reserve 15%: 42.00h / 3.297.000 VNĐ quy đổi; thực chi 0 VNĐ)
 ```
 
 ---
@@ -39,7 +40,7 @@ Toàn bộ nguồn lực phục vụ đề tài NCKH **SmartOutfit** trong khung
 ## 2. Quỹ Thời Gian Khả Dụng Thực Tế Của Nhân Lực (Available Hours)
 
 ### 2.1. Công thức và giả định tính toán
-- **Thời gian thực hiện dự án:** `08 tuần` liên tục (từ Tuần 1 đến Tuần 5).
+- **Thời gian thực hiện dự án:** `08 tuần` liên tục (từ Tuần 1 đến Tuần 8).
 - **Quỹ giờ rảnh thực tế mỗi tuần:** Đã trừ lịch học chính khoá trên lớp, lịch thi giữa kỳ/cuối kỳ, lịch bài tập các môn khác và lịch sinh hoạt cá nhân.
 - **Hệ số hiệu suất thực tế (`Focus Factor`):** Áp dụng `0.75` (tức 75% thời gian ngồi làm việc thực sự tạo ra đầu ra, 25% còn lại cho chuyển ngữ cảnh, trao đổi vặt và nghỉ ngắn).
 - **Công thức:**
@@ -92,10 +93,12 @@ Toàn bộ nguồn lực phục vụ đề tài NCKH **SmartOutfit** trong khung
 
 ## 4. Thống Kê Hạ Tầng, Công Cụ Và Dữ Liệu Hiện Có
 
-| Loại nguồn lực | Chi tiết | Khả năng cung ứng | Giới hạn / Ràng buộc |
-| :--- | :--- | :--- | :--- |
-| **Máy tính / GPU** | 05 Laptop cá nhân (CPU Core i5/Ryzen 5+, RAM 8–16 GB, SSD >= 256 GB, GPU tích hợp/onboard, không yêu cầu GPU/VRAM rời) + 05 điện thoại | Có sẵn 100%, chạy mượt Next.js + FastAPI + SQLite cục bộ | Không có GPU/VRAM rời chuyên dụng → không dùng Deep Learning/CV (thuộc Out-of-Scope). |
-| **Cloud / Hosting** | Chạy `localhost` khi demo & thực nghiệm; tùy chọn deploy miễn phí Vercel / Render | Miễn phí (0 VNĐ), đủ phục vụ demo và >= 10 người dùng thử | Render Free Tier tự ngủ đông sau 15 phút không truy cập; Vercel giới hạn 100 GB bandwidth/tháng. |
-| **API / Dữ liệu** | Bộ dữ liệu tự tạo `>= 50` món đồ + Thời tiết giả lập chuẩn hoá / OpenWeatherMap Free Tier | Có sẵn / tự biên soạn hợp pháp, không vướng bản quyền | OpenWeatherMap Free Tier giới hạn 60 calls/phút, 1.000.000 calls/tháng. |
-| **Phần mềm / Tooling** | VS Code, Git/GitHub, GitHub Projects, Draw.io, Google Forms, Node.js 18+, Python 3.10+ | Miễn phí / Tài khoản giáo dục | Không phát sinh chi phí bản quyền; giới hạn lưu trữ GitHub repo chuẩn. |
+| Loại nguồn lực | Chi tiết | Khả năng cung ứng | Giới hạn / Hạn mức miễn phí | Phương án thay thế nếu hết quota |
+| :--- | :--- | :--- | :--- | :--- |
+| **Máy cá nhân (CPU / RAM / GPU)** | 05 Laptop cá nhân (đa số CPU Core i5/Ryzen 5+, RAM 8–16 GB; riêng máy Tech Lead Đặng Xuân Minh: Intel Core i3-1005G1, RAM 4 GB, Intel UHD Graphics onboard ~1 GB VRAM chia sẻ) + 05 điện thoại | Có sẵn 100% | Không có GPU/VRAM rời chuyên dụng → không dùng Deep Learning/CV (Out-of-Scope); máy RAM 4 GB dễ thiếu RAM khi chạy song song IDE + dev server | Dùng máy Dev (hoặc thành viên RAM >= 8 GB) làm máy demo/build chính; mượn máy phòng thực hành khoa; dùng Chrome/Edge DevTools thay điện thoại |
+| **Cloud thử nghiệm (Colab/Kaggle/VPS)** | Colab / Kaggle / VPS: **Không sử dụng (`N/A`)** do dùng Rule-based. Deploy demo: `localhost` hoặc Vercel / Render Free Tier | Miễn phí (`0 VNĐ`) | Render Free: tự ngủ đông sau 15 phút không truy cập (`750 giờ/tháng`); Vercel Hobby: `100 GB` bandwidth/tháng | Chuyển sang chạy trực tiếp `localhost` (`:3000` / `:8000`) kết hợp mạng LAN hoặc tunnel tạm khi thực nghiệm/bảo vệ |
+| **HQT CSDL & Lưu trữ** | SQLite 3 (file `.db`, tương thích schema PostgreSQL 15), thư mục ảnh nén cục bộ (`FastAPI StaticFiles`), sao lưu Google Drive | Miễn phí, sẵn sàng | File `.db < 5 MB`, thư mục ảnh `~50–100 MB`; Google Drive Free: `15 GB/tài khoản` | Cài PostgreSQL 15 local miễn phí nếu cần kiểm thử nâng cao; nếu Drive đầy chuyển sang Drive thành viên khác hoặc lưu CSV cục bộ |
+| **API** | OpenWeatherMap Free Tier; **không sử dụng LLM API** | Miễn phí (`0 VNĐ`) | `60 calls/phút`, `1.000.000 calls/tháng`; LLM: **`0 token`** | Dùng bộ chọn/giả lập thời tiết cục bộ tích hợp sẵn trong Backend FastAPI (hoạt động 100% offline) |
+| **Dataset** | Tủ đồ mẫu `>= 50` món đồ + dữ liệu khảo sát `>= 10` người dùng | Tự tạo / thu thập hợp pháp | Dung lượng `~50–100 MB`; giấy phép: tự chụp, phi thương mại, ẩn danh 100% | Mở rộng thêm ảnh mẫu từ nguồn giấy phép mở `CC0` nếu thiếu mẫu |
+| **Phần mềm / Tooling** | VS Code, Git/GitHub, GitHub Projects, Draw.io, Google Forms, Node.js `>= 18.x`, Python `>= 3.10`, Next.js / Tailwind CSS / FastAPI | Miễn phí / mã nguồn mở (`MIT/BSD`) | GitHub repo khuyến nghị `< 1 GB`, file `< 100 MB`; Google Forms miễn phí | Cấu hình `.gitignore` loại trừ `node_modules/`, `venv/`, `.env`; dùng Mermaid.js / LibreOffice khi ngoại tuyến |
 
