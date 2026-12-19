@@ -1,8 +1,8 @@
 # 01. Tổng Quan Và Mục Tiêu Dự Án
 
 > **Nhóm:** `nhom07-66httt1` · **Học phần:** Quản Lý Dự Án Công Nghệ Thông Tin · **Nhiệm vụ:** Task 01 – Xác định phạm vi dự án từ đề tài NCKH
-> **Người phụ trách tệp:** Vũ Tuấn Khanh (BA – STT 2) · **Phiên bản:** 1.0 · **Ngày:** 16/12/2026  
-> **Đồng bộ với:** `02_tuyen_bo_pham_vi.md` (v1.0), `03_wbs_phan_ra_cong_viec.md` (v1.0), **CR-01** tại `05_kiem_soat_thay_doi_pham_vi.md`.
+> **Người phụ trách tệp:** Vũ Tuấn Khanh (BA – STT 2) · **Phiên bản:** 1.1 · **Ngày:** 19/12/2026  
+> **Đồng bộ với:** `02_tuyen_bo_pham_vi.md` (v1.0), `03_wbs_phan_ra_cong_viec.md` (v1.0), **CR-01**, **CR-02** tại `05_kiem_soat_thay_doi_pham_vi.md`.
 >
 > *Ghi chú:* Các chỉ tiêu SMART, sản phẩm `SP1`–`SP5` và hướng tiếp cận đã được nhóm chốt trong `02_tuyen_bo_pham_vi.md`. Mục còn ghi **[Cần khảo sát xác nhận]** sẽ được kiểm chứng bằng bảng hỏi baseline (gói `2.2` / Issue `#8`); mục còn ghi **[Giả định]** chưa được xác nhận trong hồ sơ nhóm.
 
@@ -17,7 +17,7 @@
 | **Giảng viên hướng dẫn** | ThS. Đỗ Oanh Cường |
 | **Quản lý dự án (PM)** | Phùng Minh Anh |
 | **Thành viên** | Vũ Tuấn Khanh, Đặng Xuân Minh, Vũ Huy Hoàng, Trần Thị Anh Thư |
-| **Thời gian thực hiện** | 05 tuần (đường cơ sở **CR-01**) |
+| **Thời gian thực hiện** | 08 tuần (đường cơ sở **CR-01**, điều chỉnh theo **CR-02**) |
 
 ---
 
@@ -98,4 +98,4 @@ Nghiên cứu và xây dựng mẫu thử hệ thống gợi ý trang phục cá
 | `02_tuyen_bo_pham_vi.md` | Tuyên bố phạm vi, sản phẩm bàn giao, tiêu chí nghiệm thu, In/Out-of-Scope | Vũ Huy Hoàng (Dev) |
 | `03_wbs_phan_ra_cong_viec.md` | WBS 3 cấp và từ điển WBS | Đặng Xuân Minh (Tech Lead) |
 | `04_raci_va_kiem_soat_pham_vi.md` | Ma trận RACI và tổng hợp kiểm soát phạm vi | Trần Thị Anh Thư (QA) |
-| `05_kiem_soat_thay_doi_pham_vi.md` | Quy trình kiểm soát thay đổi phạm vi và Change Log (`CR-01`) | Phùng Minh Anh (PM) |
+| `05_kiem_soat_thay_doi_pham_vi.md` | Quy trình kiểm soát thay đổi phạm vi và Change Log (`CR-01`, `CR-02`) | Phùng Minh Anh (PM) |

@@ -2,15 +2,15 @@
 
 > **Nhóm:** `nhom07-66httt1` · **Học phần:** Quản Lý Dự Án Công Nghệ Thông Tin · **Nhiệm vụ:** Task 03 – Ước lượng và Đánh giá nguồn lực  
 > **Đề tài NCKH:** Nghiên cứu hệ thống gợi ý trang phục cá nhân nhằm tối ưu hoá thời gian lựa chọn của người dùng (*SmartOutfit*)  
-> **Người phụ trách tệp:** Vũ Tuấn Khanh (BA – STT 2, GitHub `tuankhanh594`) · **Phiên bản:** 1.0 · **Ngày:** 10/12/2026  
-> **Đầu vào đối chiếu:** `03_danh_gia_va_can_bang_nguon_luc.md` (Mục 3 – Tính khả thi dữ liệu; Mục 4 – phân bổ BA + QA cho `4.4`, `5.1`), `05_du_toan_chi_phi_va_ha_tang.md` (Mục 3.2 – nguồn lực dữ liệu), `01_tong_quan_va_muc_tieu.md` (`MT3`–`MT5`), `02_tuyen_bo_pham_vi.md` (tiêu chí nghiệm thu `SP4`).  
+> **Người phụ trách tệp:** Vũ Tuấn Khanh (BA – STT 2, GitHub `tuankhanh594`) · **Phiên bản:** 1.1 (đồng bộ **CR-02**: 08 tuần / 280.00h) · **Ngày:** 19/12/2026  
+> **Đầu vào đối chiếu:** `03_danh_gia_va_can_bang_nguon_luc.md` (Mục 2 – phân bổ BA + QA cho `4.4`, `5.1`; Mục 3 – đánh giá khả thi), `05_du_toan_chi_phi_va_ha_tang.md` (Mục 1 – hạng mục *Data*), `01_tong_quan_va_muc_tieu.md` (`MT3`–`MT5`), `02_tuyen_bo_pham_vi.md` (tiêu chí nghiệm thu `SP4`).  
 > **Issue liên quan:** `#7` (Task 02–03), `#8` (`2.2`), `#19` (`4.4`), `#20` (`5.1`).
 
 ---
 
 ## 1. Mục Đích Và Phạm Vi Đánh Giá
 
-Tệp `03_danh_gia_va_can_bang_nguon_luc.md` (Mục 3.1) kết luận mẫu thực nghiệm `>= 10` người dùng "khả thi 100% trong Tuần 4". Tệp này kiểm tra lại kết luận đó ở mức chi tiết hơn, vì `MT3`, `MT4`, `MT5` và sản phẩm `SP4` phụ thuộc hoàn toàn vào dữ liệu người dùng thật. Phạm vi gồm:
+Giả định `A2` tại `02_tuyen_bo_pham_vi.md` cho rằng nhóm huy động được tối thiểu 10 người dùng thử mà không phát sinh chi phí. Tệp này kiểm tra lại giả định đó ở mức chi tiết hơn, vì `MT3`, `MT4`, `MT5` và sản phẩm `SP4` phụ thuộc hoàn toàn vào dữ liệu người dùng thật. Phạm vi gồm:
 
 1. Nguồn tuyển và quy mô mẫu thử (`>= 10` người dùng hợp lệ).
 2. Bảng hỏi baseline (gói `2.2` / `#8`) dùng làm mốc "trước khi dùng hệ thống".
@@ -38,7 +38,7 @@ Tệp `03_danh_gia_va_can_bang_nguon_luc.md` (Mục 3.1) kết luận mẫu th�
 | Hạng mục | Số lượng | Ghi chú |
 | :--- | :-: | :--- |
 | Số người dùng hợp lệ tối thiểu (`SP4`) | **10** | Ngưỡng bắt buộc theo `MT3` và tiêu chí nghiệm thu. |
-| Tỷ lệ bỏ cuộc / dữ liệu lỗi dự phòng | 30% | Ước lượng thận trọng cho đợt thực nghiệm ngắn, rơi vào cuối năm. |
+| Tỷ lệ bỏ cuộc / dữ liệu lỗi dự phòng | 30% | Ước lượng thận trọng cho đợt thực nghiệm ngắn, có thể trùng lịch ôn thi. |
 | **Số người cần tuyển** | **14** | `10 / (1 - 0.3) ≈ 14.3` → tuyển 14, danh sách chờ thêm 3 người. |
 | Nguồn tuyển | Mỗi thành viên giới thiệu 3 người (5 × 3 = 15) | Bạn cùng lớp 66HTTT1, cùng khoa, bạn cùng phòng trọ, người thân đi làm. |
 
@@ -46,11 +46,11 @@ Tệp `03_danh_gia_va_can_bang_nguon_luc.md` (Mục 3.1) kết luận mẫu th�
 
 | Mốc | Thời gian | Hoạt động | Issue | Người thực hiện |
 | :-: | :-: | :--- | :-: | :--- |
-| D1 | Tuần 2 (`2026-12-12` → `2026-12-18`) | Hoàn thiện bảng hỏi baseline, phiếu đồng ý, kịch bản buổi thử; chạy thử form với 2 bạn ngoài nhóm | `#8` | BA (chính), QA (soát) |
-| D2 | Tuần 3 (`2026-12-19` → `2026-12-25`) | Tuyển 14 người, phát bảng hỏi baseline, đo baseline có bấm giờ (Mục 4.1) | `#8`, `#19` | BA, cả nhóm giới thiệu người |
-| D3 | Đầu Tuần 4 (`2026-12-26` → `2026-12-28`) | Pilot 2 người trên bản Prototype sau `#15`; sửa kịch bản/ghi log nếu lỗi | `#19` | BA + QA, Dev hỗ trợ |
-| D4 | Tuần 4 (`2026-12-28` → `2027-01-01`) | Nhập tủ đồ, dùng hệ thống `>= 3` lượt chọn đồ / người, đánh giá Thích/Không thích | `#19` | BA (5.00h) + QA (3.00h) |
-| D5 | Tuần 5 (`2027-01-02` → `2027-01-05`) | Làm sạch, xuất CSV, tính `MT3`–`MT5`, vẽ biểu đồ | `#20` | BA (5.00h) + QA (3.00h) |
+| D1 | Tuần 2–3 (`2026-12-12` → `2026-12-25`) | Hoàn thiện bảng hỏi baseline, phiếu đồng ý, kịch bản buổi thử; chạy thử form với 2 bạn ngoài nhóm; chốt danh sách 14 người + 3 dự bị | `#8` | BA (chính), QA (soát) |
+| D2 | Tuần 4–5 (`2026-12-26` → `2027-01-08`) | Phát bảng hỏi baseline, đo baseline có bấm giờ (Mục 4.1) | `#8`, `#19` | BA, cả nhóm giới thiệu người |
+| D3 | Đầu Tuần 6 (`2027-01-09` → `2027-01-11`) | Pilot 2 người trên bản Prototype sau `#15`; sửa kịch bản/ghi log nếu lỗi | `#19` | BA + QA, Dev hỗ trợ |
+| D4 | Tuần 6–7 (`2027-01-12` → `2027-01-22`) | Nhập tủ đồ, dùng hệ thống `>= 3` lượt chọn đồ / người, đánh giá Thích/Không thích | `#19` | BA (12.00h) + QA (4.00h), gồm cả D3 |
+| D5 | Tuần 8 (`2027-01-23` → `2027-01-29`) | Làm sạch, xuất CSV, tính `MT3`–`MT5`, vẽ biểu đồ | `#20` | BA (8.00h) + QA (4.00h) |
 
 ---
 
@@ -93,7 +93,7 @@ $$\text{Giảm}_i (\%) = \frac{T_{truoc,i} - T_{sau,i}}{T_{truoc,i}} \times 100\
 ### 4.2. `MT4` – Mức độ phù hợp của gợi ý (mục tiêu `>= 70%`)
 
 - **Nguồn dữ liệu:** Nút Thích / Không thích trên từng bộ phối (luồng phản hồi của gói `4.1` / `#16`).
-- **Quy mô tối thiểu:** mỗi người đánh giá `>= 5` bộ phối → `>= 50` lượt (vượt mức `>= 30` lượt ghi tại `05_du_toan_chi_phi_va_ha_tang.md` để kết quả ổn định hơn).
+- **Quy mô tối thiểu:** mỗi người đánh giá `>= 5` bộ phối → `>= 50` lượt để kết quả ổn định hơn.
 - **Công thức:**
 
 $$\text{MT4} = \frac{\text{Số lượt "Thích"}}{\text{Tổng số lượt đánh giá}} \times 100\%$$
@@ -109,6 +109,7 @@ $$\text{MT4} = \frac{\text{Số lượt "Thích"}}{\text{Tổng số lượt đ�
 $$\text{MT5}_i = \frac{\text{Số món khác nhau được gợi ý} \ge 1 \text{ lần}}{\text{Tổng số món trong tủ đồ của người } i} \times 100\%$$
 
 - **Lưu ý:** số món được gợi ý phụ thuộc số lượt gọi gợi ý. Nhóm chốt cùng một số lượt gọi cho mọi người (`>= 5` lượt, mỗi lượt `>= 3` bộ phối) để so sánh công bằng.
+- **Mẫu số của `MT5`:** bảng `outfits` trong thiết kế `#9` chỉ có 4 vị trí (áo, quần/váy, áo khoác, giày), nên món loại `accessory` không bao giờ được gợi ý. Đề xuất **không tính phụ kiện** vào tổng số món, cần QA và Tech Lead xác nhận.
 
 ### 4.4. Yêu cầu dữ liệu gửi Dev và Tech Lead
 
@@ -121,6 +122,16 @@ $$\text{MT5}_i = \frac{\text{Số món khác nhau được gợi ý} \ge 1 \text
 | `feedback` | `participant_code`, `outfit_id`, `rating` (`like` / `dislike`), `created_at` | `MT4` |
 | Xuất dữ liệu | Script / endpoint xuất CSV cho 3 bảng trên | `5.1` / `#20` |
 
+**Đối chiếu với ERD/API đã nộp ở `#9`** (`docs/02_ke_hoach/01_kien_truc_erd_va_api.md`, 16/12/2026):
+
+| Nhu cầu đo | Thiết kế `#9` hiện có | Kết luận |
+| :--- | :--- | :--- |
+| `MT4` – lượt đánh giá | `feedbacks.is_liked`, `feedbacks.created_at` | **Đủ** |
+| `MT5` – món được gợi ý | `outfits.top_item_id`, `bottom_item_id`, `outerwear_item_id`, `shoes_item_id` | **Đủ**, nếu `outfits` chỉ lưu bộ phối đã trả về cho người dùng |
+| `MT3` – thời gian chọn | Chưa có `opened_at`, `chosen_at`, `session_id` | **Thiếu**, cần bổ sung trước khi làm `#13` |
+| Mã người tham gia | `users.name`, `users.email` (bắt buộc) | Nhập mã `Uxx` thay cho tên và email thật |
+| Xuất CSV | Chưa có trong 10 endpoint | **Thiếu**, có thể làm bằng script |
+
 ---
 
 ## 5. Rủi Ro Mẫu Thử Và Phương Án Dự Phòng
@@ -128,12 +139,12 @@ $$\text{MT5}_i = \frac{\text{Số món khác nhau được gợi ý} \ge 1 \text
 | Mã | Rủi ro | Khả năng | Ảnh hưởng | Dấu hiệu nhận biết | Phương án phòng ngừa | Phương án dự phòng khi xảy ra | Người theo dõi |
 | :-: | :--- | :-: | :-: | :--- | :--- | :--- | :--- |
 | DR-01 | Không đủ `>= 10` người hoàn thành 3 buổi | Trung bình | Cao | Cuối D2 có `< 12` người điền baseline | Tuyển 14 người + 3 dự bị; nhắc lịch qua Zalo trước mỗi buổi | Gọi danh sách dự bị; gộp buổi hướng dẫn và phiên đo sau thành 1 buổi trực tiếp | BA |
-| DR-02 | Tuần 4 trùng nghỉ Tết Dương lịch (`2027-01-01`) và lịch ôn thi | Cao | Trung bình | Người tham gia báo bận, về quê | Dồn phiên đo sau vào `2026-12-28` → `2026-12-31`; cho phép làm online qua link LAN / tunnel tạm | Kéo dài thu thập sang `2027-01-03` (dùng vùng đệm Tuần 5), báo PM để ghi Change Log nếu lệch mốc | BA, PM |
-| DR-03 | Prototype chưa ổn định đúng lúc thực nghiệm (`#17`, `#18` cùng Tuần 4) | Trung bình | Cao | Pilot D3 gặp lỗi Blocker / Critical | Pilot 2 người ngay sau `#15`; QA ưu tiên test luồng gợi ý + phản hồi trước | Dùng bản ổn định gần nhất (tag Git) cho thực nghiệm; lỗi còn lại ghi vào phần hạn chế | QA, Dev |
+| DR-02 | Đợt thực nghiệm Tuần 6–7 (`2027-01-09` → `2027-01-22`) trùng lịch ôn thi / thi cuối kỳ của người tham gia; đợt đo baseline có ngày nghỉ Tết Dương lịch (`2027-01-01`) | Cao | Trung bình | Người tham gia báo bận, xin đổi buổi | Hỏi lịch thi khi chốt danh sách; dồn phiên đo sau vào Tuần 6; cho phép làm online qua tunnel tạm | Kéo dài thu thập tối đa tới `2027-01-24` (đầu Tuần 8), báo PM để ghi Change Log nếu lệch mốc | BA, PM |
+| DR-03 | Prototype chưa ổn định đúng lúc thực nghiệm (`#17`, `#18`, `#19` cùng Tuần 6–7) | Trung bình | Cao | Pilot D3 gặp lỗi Blocker / Critical | Pilot 2 người ngay sau `#15`; QA ưu tiên test luồng gợi ý + phản hồi trước | Dùng bản ổn định gần nhất (tag Git) cho thực nghiệm; lỗi còn lại ghi vào phần hạn chế | QA, Dev |
 | DR-04 | Người dùng không nhập đủ `>= 20` món đồ | Cao | Cao (`MT5`) | Sau buổi hướng dẫn có người `< 20` món | Buổi hướng dẫn có BA ngồi cùng nhập; cho phép chụp nhanh, chỉ cần 5 thuộc tính | Cho chọn món tương tự từ tủ đồ mẫu (`>= 50` món, `#12`) và đánh dấu "có món tương đương"; báo cáo riêng nhóm này | BA |
 | DR-05 | Baseline tự khai sai lệch, làm `MT3` bị phóng đại | Cao | Trung bình | Q5 chênh lớn so với số đo bấm giờ | Dùng số đo bấm giờ làm mốc chính (Mục 4.1) | Báo cáo cả hai cách tính; kết luận theo số đo bấm giờ | BA, QA |
 | DR-06 | Thiên lệch thiện cảm: người quen đánh giá "Thích" để ủng hộ nhóm | Cao | Trung bình (`MT4`) | Tỷ lệ Thích gần 100% ở nhiều người | Hướng dẫn trung lập, nhấn mạnh cần đánh giá thật; ẩn danh; người hướng dẫn không đứng cạnh khi chấm | Báo cáo phân bố theo người; nêu rõ trong phần hạn chế | QA |
-| DR-07 | Log thiếu trường hoặc mất dữ liệu (`chosen_at` rỗng, mất file SQLite) | Trung bình | Cao | Kiểm tra cuối mỗi ngày thấy bản ghi thiếu | Chốt danh sách trường ở Mục 4.4 với Dev/TL trong Tuần 3; QA kiểm tra log ở pilot | Sao lưu CSV cuối mỗi ngày lên Google Drive nhóm; ghi tay thời gian bằng đồng hồ bấm giờ song song | QA, Dev |
+| DR-07 | Log thiếu trường hoặc mất dữ liệu (`chosen_at` rỗng, mất file SQLite) | Trung bình | Cao | Kiểm tra cuối mỗi ngày thấy bản ghi thiếu | Chốt danh sách trường ở Mục 4.4 với Dev/TL trước khi bắt đầu `#13` (`2026-12-26`); QA kiểm tra log ở pilot | Sao lưu CSV cuối mỗi ngày lên Google Drive nhóm; ghi tay thời gian bằng đồng hồ bấm giờ song song | QA, Dev |
 | DR-08 | Lộ thông tin cá nhân (ảnh quần áo kèm mặt, tên thật) | Thấp | Cao | Ảnh có khuôn mặt, tên trong form | Chỉ dùng mã `Uxx`; hướng dẫn chụp riêng món đồ; không đưa ảnh vào repo | Xoá ảnh vi phạm, giữ lại thuộc tính; không đưa dữ liệu thô lên GitHub | BA |
 
 ---
@@ -142,21 +153,21 @@ $$\text{MT5}_i = \frac{\text{Số món khác nhau được gợi ý} \ge 1 \text
 
 | Hạng mục | Đánh giá | Điều kiện để giữ mức khả thi |
 | :--- | :-: | :--- |
-| Mẫu `>= 10` người dùng | **Khả thi có điều kiện** | Tuyển 14 + 3 dự bị ngay trong Tuần 3; chạy xong phiên đo sau trước `2026-12-31`. |
-| Bảng hỏi baseline (`#8`) | **Khả thi** | Chốt form trong Tuần 2, chạy thử với 2 người ngoài nhóm. |
+| Mẫu `>= 10` người dùng | **Khả thi có điều kiện** | Chốt danh sách 14 + 3 dự bị trong Tuần 3; chạy xong phiên đo sau trước `2027-01-22`. |
+| Bảng hỏi baseline (`#8`) | **Khả thi** | Chốt form trước `2026-12-25`, chạy thử với 2 người ngoài nhóm. |
 | Đo `MT3` | **Khả thi có điều kiện** | Có số đo bấm giờ trước–sau và log `opened_at` / `chosen_at`. |
 | Đo `MT4` | **Khả thi** | Luồng Thích / Không thích của `#16` hoạt động; `>= 50` lượt đánh giá. |
-| Đo `MT5` | **Rủi ro cao nhất** | Người dùng nhập đủ `>= 20` món; có bảng `suggestion_item`. |
-| Nguồn lực BA + QA (`4.4`, `5.1`) | **Khả thi** | Giữ phân bổ BA `5.00h` + QA `3.00h` mỗi gói như `03_danh_gia_va_can_bang_nguon_luc.md` (Mục 4). |
+| Đo `MT5` | **Rủi ro cao nhất** | Người dùng nhập đủ `>= 20` món; lưu đủ bộ phối đã gợi ý trong `outfits`. |
+| Nguồn lực BA + QA (`4.4`, `5.1`) | **Khả thi** | Giữ phân bổ `4.4`: BA `12.00h` + QA `4.00h`; `5.1`: BA `8.00h` + QA `4.00h` như `03_danh_gia_va_can_bang_nguon_luc.md` (Mục 2). |
 | Chi phí | **0 VNĐ** | Google Forms, Google Drive, đồng hồ bấm giờ trên điện thoại. |
 
-Kết luận: kết luận "khả thi 100%" ở `03_danh_gia_va_can_bang_nguon_luc.md` được điều chỉnh thành **khả thi có điều kiện**. Ba điều kiện quyết định là tuyển dư 40% người tham gia, chốt yêu cầu ghi log trong Tuần 3 và hoàn thành phiên đo trước kỳ nghỉ Tết Dương lịch.
+Kết luận: giả định `A2` được đánh giá là **khả thi có điều kiện**. Ba điều kiện quyết định là tuyển dư 40% người tham gia, chốt yêu cầu ghi log trước khi lập trình Backend (`2026-12-26`) và hoàn thành phiên đo trong Tuần 6–7.
 
 ### 6.1. Việc cần chốt với nhóm
 
 | Việc | Người nhận | Hạn |
 | :--- | :--- | :-: |
-| Duyệt bảng hỏi 12 câu và phiếu đồng ý | PM (`iam-mia`), QA (`ahnhtu22`) | `2026-12-16` |
-| Xác nhận ghi log các trường ở Mục 4.4 | TL (`XuanMinh833`), Dev (`HuyHoang5906`) | `2026-12-19` |
-| Mỗi thành viên gửi 3 người tham gia | Cả nhóm | `2026-12-20` |
-| Bổ sung DR-01 → DR-08 vào Sổ đăng ký rủi ro (`docs/03_giam_sat_rui_ro/`) | PM | `2026-12-18` |
+| Duyệt bảng hỏi 12 câu và phiếu đồng ý | PM (`iam-mia`), QA (`ahnhtu22`) | `2026-12-24` |
+| Xác nhận ghi log các trường ở Mục 4.4 | TL (`XuanMinh833`), Dev (`HuyHoang5906`) | `2026-12-22` |
+| Mỗi thành viên gửi 3 người tham gia | Cả nhóm | `2026-12-23` |
+| Bổ sung DR-01 → DR-08 vào Sổ đăng ký rủi ro (`docs/03_giam_sat_rui_ro/`) | PM | `2026-12-25` |
