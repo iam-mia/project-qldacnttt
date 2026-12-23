@@ -54,12 +54,12 @@ Nghiên cứu và xây dựng mẫu thử hệ thống gợi ý trang phục cá
 
 | Mã | Mục tiêu | S – Cụ thể | M – Đo lường | A – Khả thi | R – Liên quan | T – Thời hạn |
 | :-: | :--- | :--- | :--- | :--- | :--- | :-: |
-| MT1 | Số hoá tủ đồ | Người dùng thêm/sửa/xoá món đồ kèm ảnh và thuộc tính (loại, màu, chất liệu, mùa, mức độ trang trọng) | Một người dùng nhập được ≥ 20 món đồ; thao tác thêm 1 món ≤ 1 phút | Dùng form và chụp ảnh, không cần nhận diện tự động | Là dữ liệu đầu vào bắt buộc cho gợi ý | Tuần 7–8 |
-| MT2 | Gợi ý theo thời tiết và dịp | Đề xuất bộ phối dựa trên điều kiện thời tiết/nhiệt độ và dịp sử dụng (bối cảnh thời tiết chọn/giả lập; sẵn sàng mở rộng API thời tiết miễn phí) | Mỗi yêu cầu trả về ≥ 3 bộ phối trong ≤ 3 giây | Luật phối đồ rule-based, không phụ thuộc API trả phí | Giải quyết trực tiếp vấn đề 1 và 2 | Tuần 6 |
-| MT3 | Rút ngắn thời gian lựa chọn | So sánh thời gian chọn đồ trước và sau khi dùng hệ thống | Giảm ≥ 30% thời gian chọn trung bình trên ≥ 10 người dùng thử | Thử nghiệm trong 1 tuần với bạn bè, sinh viên | Là mục tiêu chính của đề tài | Tuần 7–8 |
-| MT4 | Mức độ phù hợp của gợi ý | Người dùng đánh giá thích/không thích từng gợi ý | ≥ 70% gợi ý được đánh giá "phù hợp" | Có cơ chế phản hồi đơn giản trong ứng dụng | Đo chất lượng hệ thống gợi ý | Tuần 7–8 |
-| MT5 | Tận dụng tủ đồ | Hệ thống hạn chế gợi ý lặp lại món vừa mặc | ≥ 60% số món trong tủ đồ được gợi ý ít nhất 1 lần trong tuần thử nghiệm | Dùng lịch sử mặc để xoay vòng | Giải quyết vấn đề 3 | Tuần 7–8 |
-| MT6 | Hoàn thành hồ sơ quản lý dự án | Đủ tài liệu phạm vi, WBS, RACI, kế hoạch, rủi ro, báo cáo | 100% tài liệu nộp đúng hạn, đúng thư mục và nhánh nhóm | Phân công mỗi thành viên phụ trách tệp riêng | Yêu cầu của học phần | Tuần 7–8 |
+| MT1 | Số hoá tủ đồ | Người dùng thêm/sửa/xoá món đồ kèm ảnh và thuộc tính (loại, màu, chất liệu, mùa, mức độ trang trọng) | Một người dùng nhập được ≥ 20 món đồ; thao tác thêm 1 món ≤ 1 phút | Dùng form và chụp ảnh, không cần nhận diện tự động | Là dữ liệu đầu vào bắt buộc cho gợi ý | Tuần 8–10 |
+| MT2 | Gợi ý theo thời tiết và dịp | Đề xuất bộ phối dựa trên điều kiện thời tiết/nhiệt độ và dịp sử dụng (bối cảnh thời tiết chọn/giả lập; sẵn sàng mở rộng API thời tiết miễn phí) | Mỗi yêu cầu trả về ≥ 3 bộ phối trong ≤ 3 giây | Luật phối đồ rule-based, không phụ thuộc API trả phí | Giải quyết trực tiếp vấn đề 1 và 2 | Tuần 7 |
+| MT3 | Rút ngắn thời gian lựa chọn | So sánh thời gian chọn đồ trước và sau khi dùng hệ thống | Giảm ≥ 30% thời gian chọn trung bình trên ≥ 10 người dùng thử | Thử nghiệm trong 1 tuần với bạn bè, sinh viên | Là mục tiêu chính của đề tài | Tuần 8–10 |
+| MT4 | Mức độ phù hợp của gợi ý | Người dùng đánh giá thích/không thích từng gợi ý | ≥ 70% gợi ý được đánh giá "phù hợp" | Có cơ chế phản hồi đơn giản trong ứng dụng | Đo chất lượng hệ thống gợi ý | Tuần 8–10 |
+| MT5 | Tận dụng tủ đồ | Hệ thống hạn chế gợi ý lặp lại món vừa mặc | ≥ 60% số món trong tủ đồ được gợi ý ít nhất 1 lần trong tuần thử nghiệm | Dùng lịch sử mặc để xoay vòng | Giải quyết vấn đề 3 | Tuần 8–10 |
+| MT6 | Hoàn thành hồ sơ quản lý dự án | Đủ tài liệu phạm vi, WBS, RACI, kế hoạch, rủi ro, báo cáo | 100% tài liệu nộp đúng hạn, đúng thư mục và nhánh nhóm | Phân công mỗi thành viên phụ trách tệp riêng | Yêu cầu của học phần | Tuần 8–10 |
 
 ---
 
@@ -67,9 +67,9 @@ Nghiên cứu và xây dựng mẫu thử hệ thống gợi ý trang phục cá
 
 | Mã | Sản phẩm | Mô tả ngắn |
 | :-: | :--- | :--- |
-| SP1 | **Mẫu thử ứng dụng gợi ý trang phục** | Prototype Web (Frontend: React/Next.js + Tailwind CSS; Backend: Python FastAPI; CSDL: SQLite/PostgreSQL) gồm: tài khoản và hồ sơ sở thích, quản lý tủ đồ số, gợi ý bộ phối theo thời tiết và dịp, phản hồi thích/không thích, lịch sử trang phục |
-| SP2 | **Bộ luật và mô hình gợi ý** | Tập luật phối đồ (màu sắc, loại đồ, mức độ trang trọng, nhiệt độ) và cơ chế cá nhân hoá từ phản hồi |
-| SP3 | **Cơ sở dữ liệu tủ đồ mẫu** | Dữ liệu món đồ và bộ phối dùng để demo và thử nghiệm |
+| SP1 | **Prototype Mobile App gợi ý trang phục** | Ứng dụng di động (**React Native + Expo**) kết nối Backend (**Python FastAPI**), lưu dữ liệu trên **PostgreSQL 15** (Supabase) và lưu ảnh trên **Supabase Storage / Cloudinary** |
+| SP2 | **Hệ thống gợi ý Hybrid (AI/ML + Rule-based)** | Mô hình AI phân loại ảnh (`MobileNetV3` fine-tune trên Colab) + mô hình xếp hạng (`LightGBM`) kết hợp **Rule-based** lọc cứng thời tiết/dịp mặc |
+| SP3 | **CSDL PostgreSQL & Tập dữ liệu huấn luyện** | Lược đồ **PostgreSQL 15** + tập dữ liệu huấn luyện trích lọc từ Kaggle (`Fashion Product Images Small` MIT, `Clothing Dataset Full` CC0) + `>= 50` món tủ đồ mẫu |
 | SP4 | **Báo cáo thử nghiệm người dùng** | Số liệu đo MT3, MT4, MT5 trên nhóm người dùng thử |
 | SP5 | **Hồ sơ quản lý dự án và báo cáo NCKH** | Tài liệu phạm vi, WBS, RACI, kế hoạch, rủi ro, báo cáo tổng kết và slide thuyết trình |
 

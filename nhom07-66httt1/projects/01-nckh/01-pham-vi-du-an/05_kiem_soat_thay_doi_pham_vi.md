@@ -3,7 +3,7 @@
 > **Nhóm:** `nhom07-66httt1` · **Học phần:** Quản Lý Dự Án Công Nghệ Thông Tin  
 > **Đề tài NCKH:** Nghiên cứu hệ thống gợi ý trang phục cá nhân nhằm tối ưu hoá thời gian lựa chọn của người dùng  
 > **Người phụ trách tệp:** Phùng Minh Anh (Nhóm trưởng / PM)  
-> **Thời gian dự án:** 08 tuần (đã điều chỉnh theo `CR-02`, có xây dựng Prototype Web)
+> **Thời gian dự án:** 10 tuần (đã điều chỉnh theo `CR-03`: Mobile App + Cloud AI/ML + PostgreSQL)
 
 ---
 
@@ -84,4 +84,5 @@ Tài liệu này quy định quy trình chính thức để tiếp nhận, đán
 | :-: | :-: | :--- | :--- | :--- | :-: | :--- |
 | CR-01 | 05/12/2026 | Phùng Minh Anh (PM) | Chốt khung thời gian thực hiện dự án ban đầu và bổ sung sản phẩm Prototype Web minh họa. | Đường cơ sở (Baseline) | Đã duyệt | Nhóm trưởng & cả nhóm |
 | CR-02 | 16/12/2026 | Phùng Minh Anh (PM) | Tái ước lượng PERT theo chuẩn ISBSG/Sizing: điều chỉnh tổng nỗ lực từ `150.00h` → `280.00h` (+15% dự phòng) và dãn tiến độ từ `05 tuần` → `08 tuần`. | `+03 tuần` (`08 tuần`) | Đã duyệt | Nhóm trưởng & cả nhóm |
+| CR-03 | 23/12/2026 | Phùng Minh Anh (PM) | Chuyển giao diện sang **Mobile App (React Native/Expo)**, dùng **PostgreSQL 15** + **Cloud Storage** (bỏ SQLite), bổ sung **huấn luyện mô hình AI/ML trên Cloud** kết hợp Rule-based; tái ước lượng lên `338.00h` / `10 tuần` & bổ sung Backup theo Skill Matrix. | `+02 tuần` (`10 tuần`) | Đã duyệt | Nhóm trưởng & cả nhóm |
 
