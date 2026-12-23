@@ -3,24 +3,26 @@
 > **Nhóm:** `nhom07-66httt1` · **Học phần:** Quản Lý Dự Án Công Nghệ Thông Tin  
 > **Đề tài NCKH:** Nghiên cứu hệ thống gợi ý trang phục cá nhân nhằm tối ưu hoá thời gian lựa chọn của người dùng (*SmartOutfit*)  
 > **Gói công việc / Issue:** WBS `2.2` – GitHub Issue **`#8`** (Tuần 2–3 · `SP4`, `SP5`)  
-> **Người phụ trách:** Vũ Tuấn Khanh (BA – `tuankhanh594`, STT 2) · **Phiên bản:** 0.9 (dự thảo, chờ QA soát và PM duyệt) · **Ngày:** 19/12/2026  
+> **Người phụ trách:** Vũ Tuấn Khanh (BA – `tuankhanh594`, STT 2) · **Phiên bản:** 1.0 (dự thảo theo `CR-03`, chờ QA soát và PM duyệt) · **Ngày:** 23/12/2026  
 > **Tham chiếu:** `02_tuyen_bo_pham_vi.md` (Mục 3.1, 4.1), `01_kien_truc_erd_va_api.md` (`#9`), `02_dac_ta_bo_luat_va_scoring.md` (`#10`), `06_danh_gia_du_lieu_khao_sat.md`.
 
 ---
 
 ## 1. Mục Đích Và Phạm Vi
 
-Tài liệu mô tả hệ thống phải làm gì ở 05 luồng chính của Prototype Web, để Dev lập trình (`#13`, `#14`, `#16`) và QA viết Test Case (`#11`). Thiết kế bảng, API và công thức chấm điểm nằm ở hai tài liệu `#9` và `#10`, không lặp lại ở đây.
+Tài liệu mô tả hệ thống phải làm gì ở 05 luồng chính của Prototype Mobile App, để Dev lập trình (`#13`, `#14`, `#16`) và QA viết Test Case (`#11`). Thiết kế bảng, API và công thức chấm điểm nằm ở hai tài liệu `#9` và `#10`, không lặp lại ở đây.
+
+**Thay đổi so với bản 0.9:** chuyển từ Web sang Mobile App, SQLite sang PostgreSQL 15, lưu ảnh trên cloud, thêm bước AI gợi ý nhãn khi thêm món đồ. Tài liệu `#9` và `#10` chưa cập nhật theo `CR-03`, các chỗ lệch được ghi ở Mục 8.
 
 **Tác nhân:**
 
 | Tác nhân | Mô tả |
 | :--- | :--- |
 | **Người dùng** | Sinh viên hoặc người đi làm, tự nhập tủ đồ và nhận gợi ý |
-| **Hệ thống** | Prototype Web (Next.js, FastAPI, SQLite) và Engine gợi ý |
+| **Hệ thống** | Prototype Mobile App (React Native + Expo), Backend FastAPI, PostgreSQL 15 (Supabase), Supabase Storage/Cloudinary và Engine gợi ý Hybrid (Rule-based + AI/ML) |
 | **Người điều phối thực nghiệm** | BA/QA: cấp mã `Uxx`, hướng dẫn người dùng thử, xuất dữ liệu. Không phải người dùng cuối |
 
-**Ngoài phạm vi:** toàn bộ 08 hạng mục tại Mục 4.2 của `02_tuyen_bo_pham_vi.md`, gồm nhận diện quần áo bằng AI, thử đồ ảo, mua sắm, mạng xã hội và định vị GPS.
+**Ngoài phạm vi:** toàn bộ 08 hạng mục tại Mục 4.2 của `02_tuyen_bo_pham_vi.md`, trong đó có tách nền ảnh tự động, thử đồ ảo 3D/AR, mua sắm, mạng xã hội và định vị GPS. Hạng mục số 1 của mục đó (ứng dụng di động gốc) đang mâu thuẫn với `CR-03`, xem điểm mở O9.
 
 ---
 
@@ -57,7 +59,7 @@ Năm thuộc tính đầu là bắt buộc. Giá trị lưu khớp với bảng 
 | 4 | Mùa / Nhiệt độ | `season_temp` | `hot` Nóng (`>= 28°C`); `mild` Ấm, mát nhẹ (`20–27°C`); `cool` Se lạnh (`14–19°C`); `cold` Lạnh (`< 14°C`); `all_season` Quanh năm | Có |
 | 5 | Mức độ trang trọng | `formality` | `1` Ở nhà/Thể thao; `2` Thường ngày; `3` Đi học/Smart casual; `4` Công sở; `5` Sự kiện trang trọng | Có |
 | 6 | Tên món đồ | `name` | Chuỗi tối đa 120 ký tự | Có |
-| 7 | Ảnh | `image_url` | Tệp `.jpg` / `.webp`, `<= 2 MB` | Có |
+| 7 | Ảnh | `image_url` | Tệp `.jpg` / `.webp`, `<= 2 MB`; lưu trên Supabase Storage/Cloudinary, CSDL chỉ giữ đường dẫn | Có |
 | 8 | Phân loại chi tiết | `sub_category` | Ví dụ `t-shirt`, `shirt`, `jeans`, `blazer`, `sneaker` | Không |
 | 9 | Đang sử dụng | `is_active` | Bật (mặc định) / Tắt khi đang giặt hoặc cất đi | Không |
 
@@ -94,7 +96,7 @@ Món có nhiều màu thì chọn **màu chiếm diện tích lớn nhất**. Qu
 - **BR-03:** Prototype chọn hồ sơ trực tiếp, không yêu cầu mật khẩu.
 
 **Tiêu chí nghiệm thu:**
-- [ ] Tạo được hồ sơ mới và thấy lại hồ sơ sau khi tải lại trang.
+- [ ] Tạo được hồ sơ mới và thấy lại hồ sơ sau khi đóng và mở lại ứng dụng.
 - [ ] Sửa sở thích thì lần gợi ý kế tiếp dùng sở thích mới.
 - [ ] Không lưu được khi một màu nằm ở cả hai danh sách.
 
@@ -109,28 +111,36 @@ Món có nhiều màu thì chọn **màu chiếm diện tích lớn nhất**. Qu
 
 **Luồng chính (thêm món đồ):**
 1. Hệ thống hiển thị danh sách món đồ và tổng số món.
-2. Người dùng bấm "Thêm món đồ", chọn ảnh từ thiết bị hoặc chụp mới.
-3. Người dùng nhập tên và 05 thuộc tính bắt buộc ở Mục 3.
-4. Người dùng bấm "Lưu". Hệ thống kiểm tra, lưu ảnh cục bộ và hiển thị món mới ở đầu danh sách.
+2. Người dùng bấm "Thêm món đồ", chọn ảnh từ thư viện hoặc chụp mới. Ứng dụng chuyển ảnh sang `.jpg` và nén trước khi tải lên.
+3. Mô hình AI gợi ý sẵn loại đồ, mùa và mức độ trang trọng.
+4. Người dùng xác nhận hoặc sửa nhãn gợi ý, nhập tên, màu sắc và chất liệu cho đủ 05 thuộc tính bắt buộc ở Mục 3.
+5. Người dùng bấm "Lưu". Hệ thống kiểm tra, lưu ảnh lên cloud, lưu dữ liệu vào PostgreSQL và hiển thị món mới ở đầu danh sách.
 
 **Luồng thay thế và ngoại lệ:**
 - **1a.** Lọc theo loại đồ, màu, mùa hoặc tìm theo tên.
 - **1b.** Tủ đồ trống: hiển thị hướng dẫn thêm món đầu tiên.
 - **2a.** Ảnh sai định dạng hoặc lớn hơn 2 MB: báo lỗi, giữ các ô đã nhập (API trả `400`).
-- **3a.** Thiếu thuộc tính bắt buộc: không cho lưu, đánh dấu ô còn thiếu.
-- **4a.** **Sửa:** mở món đồ, đổi thuộc tính, bấm "Lưu".
-- **4b.** **Xoá:** hệ thống hỏi xác nhận trước khi xoá.
-- **4c.** **Tạm ẩn:** tắt "Đang sử dụng" để món không xuất hiện trong gợi ý.
+- **2b.** Người dùng từ chối quyền camera hoặc thư viện ảnh: giải thích lý do cần quyền và cho chọn cách còn lại.
+- **3a.** Mô hình lỗi, quá chậm hoặc không chắc chắn: bỏ qua gợi ý, người dùng nhập tay như bình thường.
+- **4a.** Thiếu thuộc tính bắt buộc: không cho lưu, đánh dấu ô còn thiếu.
+- **5a.** Mất mạng khi tải ảnh: báo lỗi, giữ dữ liệu đã nhập, cho bấm lại, không tạo món trùng.
+
+**Thao tác khác trên món đồ:**
+- **Sửa:** mở món đồ, đổi thuộc tính, bấm "Lưu".
+- **Xoá:** hệ thống hỏi xác nhận trước khi xoá.
+- **Tạm ẩn:** tắt "Đang sử dụng" để món không xuất hiện trong gợi ý.
 
 **Quy tắc nghiệp vụ:**
 - **BR-04:** Người dùng chỉ xem và sửa món đồ thuộc hồ sơ đang chọn.
 - **BR-05:** Món đã có trong bộ phối hoặc lịch sử mặc thì không xoá hẳn mà chuyển `is_active = FALSE`, để giữ số liệu `MT5` và lịch sử *(chờ TL xác nhận – điểm mở O4)*.
 - **BR-06:** Ảnh chỉ chụp món đồ, không có khuôn mặt.
+- **BR-14:** Nhãn do AI gợi ý chỉ được lưu sau khi người dùng bấm "Lưu". Giá trị người dùng chọn luôn được ưu tiên.
 
 **Tiêu chí nghiệm thu:**
 - [ ] Một hồ sơ lưu và quản lý được `>= 20` món đồ.
 - [ ] Thêm một món mất `<= 1 phút`, tính từ lúc bấm "Thêm món đồ" đến khi món xuất hiện trong danh sách.
-- [ ] Thêm, xem, lọc, tìm, sửa, xoá đều chạy đúng trên máy tính và điện thoại.
+- [ ] Thêm, xem, lọc, tìm, sửa, xoá đều chạy đúng trên Android và iOS qua Expo Go.
+- [ ] Khi tắt mô hình AI, người dùng vẫn thêm được món đồ bằng cách nhập tay.
 
 ### 4.3. UC-03 – Chọn Bối Cảnh Và Nhận Gợi Ý
 
@@ -146,18 +156,20 @@ Món có nhiều màu thì chọn **màu chiếm diện tích lớn nhất**. Qu
 2. Người dùng chọn dịp: đi học, đi làm, đi chơi, hẹn hò, sự kiện trang trọng, thể thao.
 3. Người dùng chọn một bối cảnh thời tiết có sẵn (trạng thái và nhiệt độ).
 4. Người dùng bấm "Gợi ý cho tôi".
-5. Hệ thống áp dụng bộ luật ở `#10` và trả về `>= 3` bộ phối, xếp theo điểm giảm dần.
+5. Hệ thống lọc bằng bộ luật ở `#10`, xếp hạng bằng mô hình cá nhân hoá và trả về `>= 3` bộ phối, xếp theo điểm giảm dần.
 6. Mỗi bộ phối hiển thị ảnh từng món, lý do phù hợp và ba nút: Thích, Không thích, Chọn mặc hôm nay.
 
 **Luồng thay thế và ngoại lệ:**
 - **4a.** Thiếu dịp hoặc thời tiết: không gửi yêu cầu, nhắc chọn đủ.
+- **4b.** Mất mạng hoặc Backend chưa phản hồi (gói Render miễn phí ngủ sau 15 phút): hiển thị trạng thái đang kết nối và cho thử lại.
 - **5a.** Tủ đồ thiếu áo hoặc quần/váy: API trả `422`, màn hình nêu loại đồ còn thiếu và có nút sang UC-02.
 - **5b.** Bộ lọc cho ít hơn 3 tổ hợp: áp dụng `HR-04` (nới mức trang trọng 1 bậc) và ghi rõ trong lý do.
 - **5c.** Đã nới mà vẫn dưới 3 bộ: hiển thị số bộ hiện có và gợi ý bổ sung loại đồ còn ít *(điểm mở O3)*.
+- **5d.** Mô hình xếp hạng lỗi hoặc chưa có dữ liệu phản hồi: xếp theo công thức chấm điểm ở `#10`.
 - **6a.** Người dùng đổi dịp hoặc thời tiết rồi gợi ý lại: vẫn thuộc cùng một phiên, không đặt lại `opened_at`.
 
 **Quy tắc nghiệp vụ:**
-- **BR-07:** Mọi bộ phối phải thoả các luật cứng `HR-01` → `HR-03`, trừ phần nới lỏng của `HR-04`.
+- **BR-07:** Mọi bộ phối phải thoả các luật cứng `HR-01` → `HR-03`, trừ phần nới lỏng của `HR-04`. Mô hình chỉ đổi thứ tự, không đưa lại bộ đã bị luật cứng loại.
 - **BR-08:** Món có `is_active = FALSE` không được gợi ý.
 - **BR-09:** `outfits` chỉ lưu bộ phối đã trả về cho người dùng, không lưu tổ hợp trung gian, để tính đúng `MT5`.
 
@@ -226,11 +238,12 @@ Món có nhiều màu thì chọn **màu chiếm diện tích lớn nhất**. Qu
 
 | Mã | Yêu cầu | Cách kiểm tra |
 | :-: | :--- | :--- |
-| NFR-01 | Gợi ý phản hồi trung bình `<= 3 giây` trên `localhost` | Đo `latency_ms` và thời gian trên trình duyệt (`#17`) |
-| NFR-02 | Giao diện dùng được trên điện thoại và máy tính | Kiểm tra thủ công ở hai kích thước màn hình |
+| NFR-01 | Gợi ý phản hồi trung bình `<= 3 giây`, tính cả thời gian mô hình chạy | Đo `latency_ms` và thời gian trên Mobile App khi Backend đã khởi động (`#17`) |
+| NFR-02 | Ứng dụng dùng được trên Android và iOS | Chạy Expo Go trên tối thiểu 01 máy Android và 01 máy iOS thật |
 | NFR-03 | Nhãn, thông báo lỗi và lý do gợi ý bằng tiếng Việt | Rà soát giao diện |
 | NFR-04 | Không thu thập tên thật, số điện thoại, ảnh khuôn mặt của người dùng thử | Kiểm tra CSDL trước khi xuất CSV |
-| NFR-05 | Chạy cục bộ, chi phí 0 VNĐ, không phụ thuộc API trả phí | Chạy với `WEATHER_MODE=mock` |
+| NFR-05 | Dùng gói miễn phí (Supabase, Render, Colab/Kaggle), mặc định 0 VNĐ, không phụ thuộc API trả phí | Chạy với `WEATHER_MODE=mock`; theo dõi hạn mức 500 MB CSDL và 1 GB ảnh |
+| NFR-06 | Ảnh và dữ liệu người dùng thử trên cloud chỉ ứng dụng và thành viên nhóm truy cập được | Thử mở ảnh và gọi CSDL khi không có khoá truy cập |
 
 ---
 
@@ -272,13 +285,17 @@ Các điểm chưa khớp hoặc chưa rõ khi đối chiếu với `#9` và `#1
 | O6 | Có loại `accessory` nhưng bộ phối không có vị trí cho phụ kiện | Vẫn cho lưu phụ kiện, không gợi ý, không tính vào mẫu số `MT5` | TL, QA |
 | O7 | `#10` cộng 15 điểm nếu bộ phối **từng** được Thích và trừ 25 điểm nếu **từng** bị Không thích. Người dùng đổi ý sẽ bị tính cả hai, trái BR-10 | Mỗi cặp (`user_id`, `outfit_id`) chỉ giữ một bản ghi `feedbacks`, bấm lại thì cập nhật | TL, Dev |
 | O8 | Điều kiện bắt buộc có áo khoác khác nhau: ERD ghi `<= 19°C`, `HR-01` ghi `< 20°C` hoặc trời lạnh, gió, mưa | Lấy theo `HR-01`, sửa ghi chú trong ERD | TL |
+| O9 | Mục 4.2 của `02_tuyen_bo_pham_vi.md` vẫn xếp ứng dụng di động gốc vào ngoài phạm vi, trái `CR-03` | Bỏ hạng mục này, hoặc ghi rõ chỉ loại trừ việc phát hành lên App Store/Google Play | Dev, PM |
+| O10 | `#9` vẫn mô tả Next.js, SQLite và ảnh lưu cục bộ; `#10` chưa có phần AI/ML | Cập nhật hai tài liệu theo `CR-03` trước khi bắt đầu code | TL |
+| O11 | Chưa có API trả nhãn AI cho bước 3 của UC-02 | Thêm một endpoint nhận ảnh và trả về nhãn kèm độ tin cậy | TL, Dev |
+| O12 | Bộ nhãn huấn luyện lệch với Mục 3: tệp `03` của Task 03 ghi `category` 8–10 lớp, `season_weather` 3 lớp, `formality` 3 lớp; ở đây lần lượt là 5, 5 và 5 giá trị | Lập bảng ánh xạ hai bộ nhãn trước khi gán nhãn ở `#12` | TL, BA |
 
 ---
 
 ## 9. Điều Kiện Hoàn Thành Issue `#8`
 
 - [ ] 05 luồng được QA soát và PM duyệt.
-- [ ] Các điểm mở O1–O8 đã chốt.
+- [ ] Các điểm mở O1–O12 đã chốt.
 - [ ] Google Forms gồm phiếu đồng ý và 12 câu hỏi đã tạo. Liên kết: *(điền khi có)*
 - [ ] Form đã chạy thử với 2 người ngoài nhóm. Kết quả: *(điền khi có)*
 
@@ -290,16 +307,18 @@ Các điểm chưa khớp hoặc chưa rõ khi đối chiếu với `#9` và `#1
 
 > **Phiếu đồng ý tham gia thử nghiệm SmartOutfit**
 >
-> Chào bạn, nhóm 07 lớp 66HTTT1 đang nghiên cứu một ứng dụng web gợi ý trang phục từ chính tủ đồ của người dùng. Nhóm mời bạn tham gia thử nghiệm để biết ứng dụng có giúp chọn đồ nhanh hơn không.
+> Chào bạn, nhóm 07 lớp 66HTTT1 đang nghiên cứu một ứng dụng di động gợi ý trang phục từ chính tủ đồ của người dùng. Nhóm mời bạn tham gia thử nghiệm để biết ứng dụng có giúp chọn đồ nhanh hơn không.
 >
 > **Bạn sẽ làm gì:** tham gia 3 buổi.
 > 1. Trả lời 12 câu hỏi (khoảng 5 phút) và chọn đồ như thường ngày trong khi nhóm bấm giờ. Phần bấm giờ thực hiện 2 lần, ở 2 ngày khác nhau.
-> 2. Được hướng dẫn và nhập khoảng 20 món đồ vào ứng dụng.
+> 2. Được hướng dẫn cài ứng dụng trên điện thoại (qua Expo Go) và nhập khoảng 20 món đồ.
 > 3. Dùng ứng dụng để chọn đồ và đánh giá các gợi ý.
 >
 > **Dữ liệu được ghi lại:** câu trả lời khảo sát, thời gian chọn đồ, ảnh và thuộc tính món đồ, lượt Thích/Không thích. Nhóm dùng mã như `U01` thay cho tên bạn. Vui lòng chỉ chụp món đồ, không chụp khuôn mặt.
 >
-> **Dữ liệu được dùng để làm gì:** chỉ phục vụ báo cáo học phần và đề tài nghiên cứu của nhóm. Báo cáo chỉ trình bày số liệu tổng hợp hoặc theo mã. Ảnh và dữ liệu thô không được đưa lên GitHub.
+> **Nơi lưu dữ liệu:** ảnh và dữ liệu trong ứng dụng được lưu trên dịch vụ đám mây (Supabase hoặc Cloudinary), chỉ thành viên nhóm truy cập được.
+>
+> **Dữ liệu được dùng để làm gì:** chỉ phục vụ báo cáo học phần và đề tài nghiên cứu của nhóm, gồm cả việc dùng lượt Thích/Không thích để cải thiện phần gợi ý. Báo cáo chỉ trình bày số liệu tổng hợp hoặc theo mã. Ảnh và dữ liệu thô không được đưa lên GitHub.
 >
 > **Quyền của bạn:** việc tham gia là tự nguyện. Bạn có thể dừng bất cứ lúc nào, không cần nêu lý do, và có thể yêu cầu nhóm xoá dữ liệu của mình.
 >
