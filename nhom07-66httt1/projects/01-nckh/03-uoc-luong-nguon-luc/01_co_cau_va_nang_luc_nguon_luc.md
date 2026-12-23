@@ -96,7 +96,7 @@ Toàn bộ nguồn lực phục vụ đề tài NCKH **SmartOutfit** trong khung
 | 1 | Phùng Minh Anh | PM | `[Thành viên tự điền]` | `[Thành viên tự điền]` | `[Cập nhật sau khi điền cấu hình]` |
 | 2 | Vũ Tuấn Khanh | BA | Intel Core i7-10750H / 8 GB / NVIDIA GeForce GTX 1650 Max-Q (4 GB VRAM) + Intel UHD Graphics / Windows 11 Home Single Language 64-bit | iPhone 14 Pro Max / iOS 27 / 6 GB | Phục vụ khảo sát, quản lý dữ liệu & test app Expo Go. |
 | 3 | Đặng Xuân Minh | TL | `[Thành viên tự điền]` | `[Thành viên tự điền]` | `[Train trên Cloud; điền để test app]` |
-| 4 | Vũ Huy Hoàng | Dev | `[Thành viên tự điền]` | `[Thành viên tự điền]` | `[Ưu tiên máy RAM >= 16GB build React Native]` |
+| 4 | Vũ Huy Hoàng | Dev | GIGABYTE G5 MF5: Intel Core i5-13500H / 16 GB / NVIDIA GeForce RTX 4050 Laptop GPU + Intel Iris Xe Graphics / Windows 11 Home Single Language 26H2 64-bit | iQOO Z9 Turbo (V2352A) / Android / 12 GB RAM vật lý (+12 GB mở rộng) | Phụ trách build React Native/Expo & test trên máy thật. |
 | 5 | Trần Thị Anh Thư | QA | `[Thành viên tự điền]` | `[Thành viên tự điền]` | `[Kiểm thử đa màn hình Android/iOS]` |
 
 ### 4.2. Bảng hạ tầng, công cụ, lưu trữ và dữ liệu công khai
