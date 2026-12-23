@@ -273,6 +273,8 @@ Bảng này chỉ để kiểm tra mạng có vừa 70 ngày không. `LS`, `LF`,
 
 **Kết quả:** `5.3` xong ở ngày thứ 66, tức **08/02/2027**, sớm hơn hạn chót 4 ngày.
 
+**Lịch chính thức là 69 ngày.** Đây chỉ là lượt đi sơ bộ. Khi lập CPM và Gantt, nhóm đổi `3.2 → 3.3` từ `SS+3d` thành `SS+6d` để giảm việc Dev và TL làm chồng hai gói. Mạng dài **69 ngày**, bàn giao **11/02/2027**, dư 1 ngày. Xem `02_mang_cong_viec_va_duong_gang_cpm.md` và `03_bieu_do_gantt_va_toi_uu_tien_do.md`.
+
 ---
 
 ## 5. Giả Định Và Điểm Cần Nhóm Xử Lý
