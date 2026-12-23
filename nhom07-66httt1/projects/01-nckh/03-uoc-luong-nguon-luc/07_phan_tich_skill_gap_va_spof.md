@@ -167,7 +167,7 @@ Danh sách theo RACI 2.0 (`04_raci_va_kiem_soat_pham_vi.md`, Mục 3), bổ sung
 | `5.2` | PM, BA | **QA** | `K8` = 4 | Dùng chung khung báo cáo |
 | `5.3` | PM | **TL**, **QA** | `K1` = 4 / 3 | Có checklist bàn giao |
 
-**Ràng buộc thiết bị:** theo tệp `01` bản ngày 19/12/2026, máy của TL có RAM 4 GB, dễ thiếu RAM khi chạy song song IDE, Expo và FastAPI. Bản hiện tại đang để trống cấu hình của TL, nên TL cần điền lại. Nếu vẫn là 4 GB thì phải chốt máy cho TL mượn, nếu không phương án dự phòng SPOF-01 khó dùng được khi Dev vắng. Việc huấn luyện không bị ảnh hưởng vì chạy trên Colab/Kaggle.
+**Ràng buộc thiết bị:** máy của TL có RAM 4 GB (tệp `01`, Mục 4.1), dễ thiếu RAM khi chạy song song IDE, Expo và FastAPI. Cần chốt trước máy RAM `>= 8 GB` cho TL mượn, nếu không phương án dự phòng SPOF-01 khó dùng được khi Dev vắng. Việc huấn luyện không bị ảnh hưởng vì chạy trên Colab/Kaggle.
 
 **Khi nào dự phòng vào việc:** người phụ trách báo bận, hoặc không có commit hay cập nhật Issue trong 2 ngày khi gói đang `In Progress`.
 
@@ -250,7 +250,7 @@ Bảng tải theo tuần ở tệp `03` giữ mọi người gần mức quỹ v
 
 - [ ] Cả 5 thành viên xác nhận điểm kỹ năng, vai trò dự phòng và số giờ chia ở Mục 2.
 - [ ] Tech Lead và Dev chấm lại `K4`, `K6` theo AI/ML và React Native/Expo.
-- [ ] Tech Lead điền cấu hình máy vào Mục 4.1 của tệp `01`; nếu RAM dưới 8 GB thì chốt máy mượn.
+- [ ] Chốt máy RAM `>= 8 GB` cho Tech Lead dùng khi dự phòng `3.3` và `3.4`.
 - [ ] Nhóm thống nhất quy ước mức yêu cầu ở Mục 2.
 - [ ] PM duyệt hoặc từ chối `CR-04`, ghi vào Change Log của `05_kiem_soat_thay_doi_pham_vi.md`.
 - [ ] Nếu duyệt: cập nhật tệp `02`, `03`, `05`, lịch Task 04 và trường `Estimate (h)`, `Assignees` của `#12`, `#13`, `#14`, `#15`, `#17`, `#18`, `#19` trên GitHub Project #8.
