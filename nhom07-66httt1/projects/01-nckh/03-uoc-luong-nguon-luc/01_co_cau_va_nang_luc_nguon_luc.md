@@ -87,13 +87,13 @@ Toàn bộ nguồn lực phục vụ đề tài NCKH **SmartOutfit** trong khung
 
 ## 4. Thống Kê Hạ Tầng, Công Cụ, Dữ Liệu & Cấu Hình Thiết Bị Cá Nhân
 
-### 4.1. Bảng cấu hình thiết bị cá nhân của 05 thành viên *(Để trống cho thành viên tự điền)*
+### 4.1. Bảng cấu hình thiết bị cá nhân của 05 thành viên
 
 > **Hướng dẫn:** Cả 05 thành viên tự điền chính xác cấu hình Laptop và Điện thoại cá nhân vào bảng dưới đây. Sau khi điền đủ, nhóm trưởng/Tech Lead sẽ căn cứ vào RAM/CPU/OS để phân công build Android APK / iOS Expo Go và kiểm thử đa thiết bị cho phù hợp. *(Lưu ý: Huấn luyện AI/ML thực hiện 100% trên Cloud GPU, không chạy trên máy cá nhân.)*
 
 | STT | Thành viên | Vai trò | Laptop (CPU / RAM / GPU / OS) | Thiết bị Mobile (Tên máy / OS / RAM) | Ghi chú phân công theo thiết bị |
 | :-: | :--- | :---: | :--- | :--- | :--- |
-| 1 | Phùng Minh Anh | PM | `[Thành viên tự điền]` | `[Thành viên tự điền]` | `[Cập nhật sau khi điền cấu hình]` |
+| 1 | Phùng Minh Anh | PM | Dell XPS 13 9300: Intel Core i5-1035G1 (4C/8T) / 8 GB / Intel UHD Graphics / Windows 10 x64 | iPhone 15 / iOS 27 / 128 GB | Điều phối dự án, viết báo cáo NCKH & kiểm thử chéo Expo Go. |
 | 2 | Vũ Tuấn Khanh | BA | Intel Core i7-10750H / 8 GB / NVIDIA GeForce GTX 1650 Max-Q (4 GB VRAM) + Intel UHD Graphics / Windows 11 Home Single Language 64-bit | iPhone 14 Pro Max / iOS 27 / 6 GB | Phục vụ khảo sát, quản lý dữ liệu & test app Expo Go. |
 | 3 | Đặng Xuân Minh | TL | Intel Core i3-1005G1 @ 1.20GHz / 4 GB RAM (3.7 GB khả dụng) / Intel UHD Graphics / Windows 10 Home | iPhone 14 Pro Max / iOS 17 / 6 GB RAM | Train AI/ML 100% trên Cloud GPU (Colab/Kaggle); dùng máy cá nhân code API & test Expo Go. |
 | 4 | Vũ Huy Hoàng | Dev | GIGABYTE G5 MF5: Intel Core i5-13500H / 16 GB / NVIDIA GeForce RTX 4050 Laptop GPU + Intel Iris Xe Graphics / Windows 11 Home Single Language 26H2 64-bit | iQOO Z9 Turbo (V2352A) / Android / 12 GB RAM vật lý (+12 GB mở rộng) | Phụ trách build React Native/Expo & test trên máy thật. |

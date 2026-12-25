@@ -33,8 +33,8 @@
 | **S10** | Giả lập trễ hạn trên gói găng có $\sigma_D$ lớn nhất (`3.3`) và đề xuất ≥ 02 phương án phục hồi (`Fast Tracking` / `Crashing` / `Kết hợp`) | **Đạt** | `03_` (Mục 2.1 & 2.2): giả lập `3.3` trễ 7 ngày (`D_CP = 76`, `Z = -1.14`, `P = 12.71%`), so sánh 3 phương án và chọn **Kết hợp** thu hồi 7 ngày. |
 | **S11** | Kiểm chứng lại `Utilization %` và điều kiện kích hoạt Backup theo `Skill Matrix` sau khi nén lịch | **Đạt** | `03_` (Mục 2.3): kiểm tra 10 tuần, đỉnh tuần `<= 100%`, Dev/TL `84.44%`, QA `85.33%` (dùng 4h dự phòng). |
 | **S12** | Có biểu đồ Gantt Mermaid (`crit` cho gói găng) và bảng `Schedule Baseline` cho 100% gói WBS | **Đạt** | `03_` (Mục 3 & 4): biểu đồ Gantt 5 section + bảng Baseline 22 gói khớp ngày `05/12/2026 – 11/02/2027`. |
-| **S13** | Đã cập nhật `Start Date`, `Target Date` và nhãn `critical-path` lên GitHub Projects #8 và có ảnh chụp Roadmap | **Chờ PM** | Bảng đối chiếu ở Mục 3 dưới đây đã sẵn sàng; **chờ PM cập nhật Issue trên Project #8 & chụp ảnh `images/roadmap_baseline.png`**. |
-| **S14** | 100% thành viên (5/5) có ít nhất 01 commit `[task04]` từ tài khoản GitHub cá nhân | **Chờ PM** | Đã có commit của BA, Dev, TL, QA (Mục 4); **chờ PM hoàn tất commit cuối & điền đủ SHA**. |
+| **S13** | Đã cập nhật `Start Date`, `Target Date` và nhãn `critical-path` lên GitHub Projects #8 và có ảnh chụp Roadmap | **Đạt** | Đã đồng bộ 100% `Start Date`/`Target Date` 22 Issues, 5 Milestones & nhãn `critical-path` (`#B60205`) cho 15 Issues găng trên Project #8; đã có ảnh `images/roadmap_baseline.png` nhúng trong `03_`. |
+| **S14** | 100% thành viên (5/5) có ít nhất 01 commit `[task04]` từ tài khoản GitHub cá nhân | **Đạt** *(chốt khi PM push)* | BA (`40a71b0`, `6dbbb17`), Dev (`b112920`), TL (`981fb71`), QA (`79295ed`) & PM (`iam-mia` commit chốt cuối Task 04). |
 | **S15** | Không commit lên `main`, không sửa tệp gốc (`README.md`, `.gitignore`, `_template_nhom/`), không đẩy tệp rác | **Đạt** | Toàn bộ tệp Task 04 nằm trong `nhom07-66httt1/projects/01-nckh/04-lich-bieu-va-duong-gang/` trên nhánh `nhom07-66httt1`. |
 
 ---
@@ -78,4 +78,4 @@
 | 2 | Vũ Tuấn Khanh | `tuankhanh594` | BA | `40a71b0`, `6dbbb17` | Lập bảng quy đổi `E -> D`, mạng PDM 31 quan hệ (`01_`) & liên kết baseline 69 ngày |
 | 3 | Đặng Xuân Minh | `XuanMinh833` | TL | `981fb71` | Tính CPM 22 gói, vẽ mạng PDM Mermaid, tính `Z-score` (`02_`) & bổ sung cấu hình thiết bị TL |
 | 4 | Vũ Huy Hoàng | `HuyHoang5906` | Dev | `b112920` | Lập biểu đồ Gantt Mermaid, giả lập trễ 7 ngày & Schedule Baseline (`03_`), bổ sung cấu hình thiết bị Dev |
-| 5 | Trần Thị Anh Thư | `ahnhtu22` | QA | `[Chờ PM điền SHA sau khi push]` | Rà soát chéo CPM/Mermaid, lập checklist `S01–S15` (`04_`) & bổ sung cấu hình thiết bị QA |
+| 5 | Trần Thị Anh Thư | `ahnhtu22` | QA | `79295ed` | Rà soát chéo CPM/Mermaid, lập checklist `S01–S15` (`04_`) & bổ sung cấu hình thiết bị QA |
