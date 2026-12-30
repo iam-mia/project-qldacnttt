@@ -142,11 +142,15 @@ Nhà thầu phải bàn giao đầy đủ **05 sản phẩm cốt lõi (`SP1`–
    - Xác định **`G_min đạt KT`**: giá dự thầu thấp nhất trong các nhà thầu **đã vượt qua bước kỹ thuật** và **không vượt giá gói thầu (`BAC = 70.312.000 VNĐ`)**.
    - Công thức:
 
-   $$\text{Đ\_Giá}_i = \frac{G_{\min \text{ đạt KT}}}{G_i} \times 100$$
+   ```math
+   \text{Đ}_{\text{Giá}, i} = \frac{G_{\min \text{ đạt KT}}}{G_i} \times 100
+   ```
 
 3. **Bước 3 — Tính điểm tổng hợp (`Đ_TH`):**
 
-   $$\text{Đ\_TH}_i = 0{,}30 \times \text{Đ\_KT}_i + 0{,}70 \times \text{Đ\_Giá}_i$$
+   ```math
+   \text{Đ}_{\text{TH}, i} = 0{,}30 \times \text{Đ}_{\text{KT}, i} + 0{,}70 \times \text{Đ}_{\text{Giá}, i}
+   ```
 
    - Nhà thầu có **`Đ_TH` cao nhất** và có giá đề nghị trúng thầu **`<= BAC`** (`70.312.000 VNĐ`) sẽ được xếp **Hạng 1 — Đề nghị trúng thầu**.
 
